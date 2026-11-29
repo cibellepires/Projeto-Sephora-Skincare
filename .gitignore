@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Dados e artefatos grandes
+data/raw/*
+data/processed/*
+results/checkpoints/*
+!**/.gitkeep
+*.pt
+*.pth
+*.ckpt
+
+# IDE / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
