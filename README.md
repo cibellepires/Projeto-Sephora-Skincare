@@ -250,7 +250,7 @@ O estudo estará completo quando conseguir demonstrar, com métricas, curvas de 
 ## ⚙️ Como começar
 
 ```bash
-git clone <url-do-repositorio>
+git clone https://github.com/cibellepires/Projeto-Sephora-Skincare.git
 cd Projeto-Sephora-Skincare
 python -m venv .venv
 # Windows: .venv\Scripts\activate   |   Linux/macOS: source .venv/bin/activate
