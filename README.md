@@ -12,14 +12,13 @@
 
 | Pessoa | Integrante | Responsabilidade |
 |---|---|---|
-| P1 | Cibelle Pires | Preparação e validação dos dados |
-| P2 | Júlia Biancolini | Análise estatística e seleção da feature |
+| P1 | Giovana Faleiro | Preparação e validação dos dados |
+| P2 | Cibelle Pires | Análise estatística e seleção da feature |
 | P3 | Felipe Rodrigues | Implementação da MLP e integração inicial (E1/E2) |
-| P4 | Gustavo Pires | Arquiteturas alternativas (E3/E4) |
-| P5 | Giovana Faleiro | Execução dos experimentos e baselines (E0) |
+| P4 | Julia Biancolini | Arquiteturas alternativas (E3/E4) |
+| P5 | Gustavo Pires | Execução dos experimentos e baselines (E0) |
 | P6 | Yasmin Mageste | Avaliação, comparação estatística e integração |
 
-> ⚠️ A atribuição pessoa ↔ papel acima segue a ordem da lista de integrantes. Ajustem se a divisão combinada for diferente.
 
 ---
 
