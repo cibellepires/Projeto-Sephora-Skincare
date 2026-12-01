@@ -128,7 +128,7 @@ Projeto-Sephora-Skincare/
 
 **Entrega:** código reutilizável da MLP, experimentos E1/E2, checkpoints e históricos de treinamento.
 
-### P4 — Arquiteturas alternativas · *Gustavo Pires*
+### P4 — Arquiteturas alternativas · * Júlia Biancolini*
 - [ ] Implementar a Intermediate Fusion (E3).
 - [ ] Implementar a Late Additive Fusion (E4).
 - [ ] Reutilizar o treinamento, a função de perda e o otimizador definidos pela P3.
@@ -140,7 +140,7 @@ Projeto-Sephora-Skincare/
 
 **Entrega:** códigos E3/E4, diagramas das arquiteturas e documentação de suas diferenças.
 
-### P5 — Execução dos experimentos e baselines · *Júlia Biancolini*
+### P5 — Execução dos experimentos e baselines · *Gustavo Pires *
 - [ ] Organizar um executor único para E1, E2, E3 e E4.
 - [ ] Garantir mesmas partições, perda, otimizador, critérios de parada e orçamento de treinamento.
 - [ ] Executar cada arquitetura com três seeds, se viável.
