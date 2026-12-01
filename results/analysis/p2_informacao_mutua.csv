@@ -1,0 +1,9 @@
+﻿feature,rotulo,tipo,n_niveis,mi_nats,mi_nulo_media,mi_nulo_p95,mi_excedente,p_permutacao
+brand_name,Marca,categórica,168,0.104028,0.0444178,0.0510073,0.0596105,0.00497512
+tertiary_category,Categoria terciária,categórica,49,0.0506108,0.0126418,0.016927,0.037969,0.00497512
+quantidade_padronizada,Quantidade (mL ou g),numérica,,0.0304364,0.00258135,0.0111652,0.0278551,0.00497512
+secondary_category,Categoria secundária,categórica,14,0.0304332,0.00310615,0.00481361,0.027327,0.00497512
+primary_category,Categoria primária,categórica,2,0.00595439,0.000233892,0.000854523,0.0057205,0.00497512
+unidade,Unidade (mL/g),categórica,2,7.88024e-06,0.000272441,0.00107565,-0.000264561,0.860697
+price_usd,Preço da embalagem (US$),numérica,,0.0014827,0.00287439,0.0117122,-0.00139169,0.393035
+preco_por_unidade,Preço por unidade (US$/mL ou g),numérica,,0,0.00307525,0.0117859,-0.00307525,1

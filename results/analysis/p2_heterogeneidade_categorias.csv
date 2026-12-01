@@ -1,0 +1,5 @@
+﻿preco,agrupamento,k_categorias,rho_combinado,Q,gl,p_valor,I2
+preco_por_unidade,secondary_category,12,0.124968,19.3197,11,0.0555907,0.430633
+preco_por_unidade,primary_category,2,0.0583563,0.185378,1,0.666792,0
+price_usd,secondary_category,12,0.146373,12.3558,11,0.337504,0.109727
+price_usd,primary_category,2,0.142273,1.14798,1,0.283973,0.128901
