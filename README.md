@@ -131,14 +131,18 @@ Projeto-Sephora-Skincare/
 **Entrega:** código reutilizável da MLP, experimentos E1/E2, checkpoints e históricos de treinamento.
 
 ### P4 — Arquiteturas alternativas · *Júlia Biancolini*
-- [ ] Implementar a Intermediate Fusion (E3).
-- [ ] Implementar a Late Additive Fusion (E4).
-- [ ] Reutilizar o treinamento, a função de perda e o otimizador definidos pela P3.
-- [ ] E3: processar as demais features e inserir o preço antes da segunda camada oculta.
-- [ ] E4: processar o preço em caminho independente e somar sua contribuição ao logit final.
-- [ ] Documentar o fluxo de dados e as diferenças matemáticas das arquiteturas.
-- [ ] Registrar o número de parâmetros treináveis de cada modelo.
-- [ ] Manter dimensões e capacidades aproximadamente comparáveis sempre que possível.
+- [x] Implementar a Intermediate Fusion (E3).
+- [x] Implementar a Late Additive Fusion (E4).
+- [x] Reutilizar o treinamento, a função de perda e o otimizador definidos pela P3.
+- [x] E3: processar as demais features e inserir o preço antes da segunda camada oculta.
+- [x] E4: processar o preço em caminho independente e somar sua contribuição ao logit final.
+- [x] Documentar o fluxo de dados e as diferenças matemáticas das arquiteturas.
+- [x] Registrar o número de parâmetros treináveis de cada modelo.
+- [x] Manter dimensões e capacidades aproximadamente comparáveis sempre que possível.
+
+📄 Arquiteturas, reprodução e resultados de validação em [`docs/p4_arquiteturas_fusao.md`](docs/p4_arquiteturas_fusao.md).
+
+📊 Métricas, curvas e comparação pareada nos dez folds em [`reports/p4_validacao_cruzada.md`](reports/p4_validacao_cruzada.md).
 
 **Entrega:** códigos E3/E4, diagramas das arquiteturas e documentação de suas diferenças.
 
