@@ -1,0 +1,20 @@
+﻿variavel,papel,descricao
+product_id,identificador,ID do produto; não entra no modelo
+family_id,agrupamento,Família conservadora para evitar variantes em partições diferentes
+product_name,auditoria,Nome original padronizado; fora das entradas
+brand_name,entrada,Marca: imputação categórica constante e one-hot
+primary_category,entrada,Skincare ou Makeup; one-hot
+secondary_category,entrada,Subcategoria; ausente = Não informado; one-hot
+tertiary_category,entrada,Categoria mais específica; ausente = Não informado; one-hot
+highlights,entrada,Lista padronizada; multi-hot aprendido no treino; indicador de ausência
+ingredients,auditoria,Preservado; ajuda a agrupar fórmulas idênticas; fora do modelo principal
+size,auditoria,Tamanho textual original; preservado
+quantidade_padronizada,entrada,Quantidade positiva em mL ou g; sem imputação
+unidade,entrada,mL ou g; one-hot; não implica equivalência entre dimensões
+price_usd,entrada monetária alternativa,Preço total da embalagem no catálogo em USD
+preco_por_unidade,entrada monetária principal,price_usd / quantidade; US$/mL ou US$/g
+rating,origem do alvo,Nota média; proibida nas features
+reviews,elegibilidade,Mínimo de avaliações; proibida nas features
+y,alvo,1 se rating >= 4.5; 0 caso contrário
+split,partição,desenvolvimento ou teste
+fold,validação,0 a 9 no desenvolvimento; -1 no teste externo

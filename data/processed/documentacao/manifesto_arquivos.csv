@@ -1,0 +1,97 @@
+﻿arquivo,linhas,features,experimento,versao,fold,uso
+treino_somente_preco_e_unidade_sem_padronizacao.csv,2109,3,E1_preco_unidade,sem_padronizacao,,Ajuste final / teste externo. Não usar para CV.
+teste_somente_preco_e_unidade_sem_padronizacao.csv,528,3,E1_preco_unidade,sem_padronizacao,,Ajuste final / teste externo. Não usar para CV.
+treino_somente_preco_e_unidade_padronizado.csv,2109,3,E1_preco_unidade,padronizado,,Ajuste final / teste externo. Não usar para CV.
+teste_somente_preco_e_unidade_padronizado.csv,528,3,E1_preco_unidade,padronizado,,Ajuste final / teste externo. Não usar para CV.
+treino_sem_preco_sem_padronizacao.csv,2109,267,E3_sem_preco,sem_padronizacao,,Ajuste final / teste externo. Não usar para CV.
+teste_sem_preco_sem_padronizacao.csv,528,267,E3_sem_preco,sem_padronizacao,,Ajuste final / teste externo. Não usar para CV.
+treino_sem_preco_padronizado.csv,2109,267,E3_sem_preco,padronizado,,Ajuste final / teste externo. Não usar para CV.
+teste_sem_preco_padronizado.csv,528,267,E3_sem_preco,padronizado,,Ajuste final / teste externo. Não usar para CV.
+treino_com_preco_sem_padronizacao.csv,2109,268,E4_com_preco,sem_padronizacao,,Ajuste final / teste externo. Não usar para CV.
+teste_com_preco_sem_padronizacao.csv,528,268,E4_com_preco,sem_padronizacao,,Ajuste final / teste externo. Não usar para CV.
+treino_com_preco_padronizado.csv,2109,268,E4_com_preco,padronizado,,Ajuste final / teste externo. Não usar para CV.
+teste_com_preco_padronizado.csv,528,268,E4_com_preco,padronizado,,Ajuste final / teste externo. Não usar para CV.
+treino_preco_embalagem_sem_padronizacao.csv,2109,268,E4_preco_embalagem,sem_padronizacao,,Ajuste final / teste externo. Não usar para CV.
+teste_preco_embalagem_sem_padronizacao.csv,528,268,E4_preco_embalagem,sem_padronizacao,,Ajuste final / teste externo. Não usar para CV.
+treino_preco_embalagem_padronizado.csv,2109,268,E4_preco_embalagem,padronizado,,Ajuste final / teste externo. Não usar para CV.
+teste_preco_embalagem_padronizado.csv,528,268,E4_preco_embalagem,padronizado,,Ajuste final / teste externo. Não usar para CV.
+validacao_cruzada/fold_00/treino_sem_preco_sem_padronizacao.csv,1898,262,E3_sem_preco,sem_padronizacao,0,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_00/validacao_sem_preco_sem_padronizacao.csv,211,262,E3_sem_preco,sem_padronizacao,0,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_00/treino_sem_preco_padronizado.csv,1898,262,E3_sem_preco,padronizado,0,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_00/validacao_sem_preco_padronizado.csv,211,262,E3_sem_preco,padronizado,0,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_00/treino_com_preco_sem_padronizacao.csv,1898,263,E4_com_preco,sem_padronizacao,0,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_00/validacao_com_preco_sem_padronizacao.csv,211,263,E4_com_preco,sem_padronizacao,0,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_00/treino_com_preco_padronizado.csv,1898,263,E4_com_preco,padronizado,0,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_00/validacao_com_preco_padronizado.csv,211,263,E4_com_preco,padronizado,0,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_01/treino_sem_preco_sem_padronizacao.csv,1897,258,E3_sem_preco,sem_padronizacao,1,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_01/validacao_sem_preco_sem_padronizacao.csv,212,258,E3_sem_preco,sem_padronizacao,1,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_01/treino_sem_preco_padronizado.csv,1897,258,E3_sem_preco,padronizado,1,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_01/validacao_sem_preco_padronizado.csv,212,258,E3_sem_preco,padronizado,1,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_01/treino_com_preco_sem_padronizacao.csv,1897,259,E4_com_preco,sem_padronizacao,1,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_01/validacao_com_preco_sem_padronizacao.csv,212,259,E4_com_preco,sem_padronizacao,1,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_01/treino_com_preco_padronizado.csv,1897,259,E4_com_preco,padronizado,1,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_01/validacao_com_preco_padronizado.csv,212,259,E4_com_preco,padronizado,1,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_02/treino_sem_preco_sem_padronizacao.csv,1897,261,E3_sem_preco,sem_padronizacao,2,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_02/validacao_sem_preco_sem_padronizacao.csv,212,261,E3_sem_preco,sem_padronizacao,2,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_02/treino_sem_preco_padronizado.csv,1897,261,E3_sem_preco,padronizado,2,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_02/validacao_sem_preco_padronizado.csv,212,261,E3_sem_preco,padronizado,2,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_02/treino_com_preco_sem_padronizacao.csv,1897,262,E4_com_preco,sem_padronizacao,2,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_02/validacao_com_preco_sem_padronizacao.csv,212,262,E4_com_preco,sem_padronizacao,2,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_02/treino_com_preco_padronizado.csv,1897,262,E4_com_preco,padronizado,2,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_02/validacao_com_preco_padronizado.csv,212,262,E4_com_preco,padronizado,2,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_03/treino_sem_preco_sem_padronizacao.csv,1897,264,E3_sem_preco,sem_padronizacao,3,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_03/validacao_sem_preco_sem_padronizacao.csv,212,264,E3_sem_preco,sem_padronizacao,3,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_03/treino_sem_preco_padronizado.csv,1897,264,E3_sem_preco,padronizado,3,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_03/validacao_sem_preco_padronizado.csv,212,264,E3_sem_preco,padronizado,3,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_03/treino_com_preco_sem_padronizacao.csv,1897,265,E4_com_preco,sem_padronizacao,3,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_03/validacao_com_preco_sem_padronizacao.csv,212,265,E4_com_preco,sem_padronizacao,3,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_03/treino_com_preco_padronizado.csv,1897,265,E4_com_preco,padronizado,3,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_03/validacao_com_preco_padronizado.csv,212,265,E4_com_preco,padronizado,3,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_04/treino_sem_preco_sem_padronizacao.csv,1898,261,E3_sem_preco,sem_padronizacao,4,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_04/validacao_sem_preco_sem_padronizacao.csv,211,261,E3_sem_preco,sem_padronizacao,4,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_04/treino_sem_preco_padronizado.csv,1898,261,E3_sem_preco,padronizado,4,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_04/validacao_sem_preco_padronizado.csv,211,261,E3_sem_preco,padronizado,4,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_04/treino_com_preco_sem_padronizacao.csv,1898,262,E4_com_preco,sem_padronizacao,4,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_04/validacao_com_preco_sem_padronizacao.csv,211,262,E4_com_preco,sem_padronizacao,4,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_04/treino_com_preco_padronizado.csv,1898,262,E4_com_preco,padronizado,4,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_04/validacao_com_preco_padronizado.csv,211,262,E4_com_preco,padronizado,4,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_05/treino_sem_preco_sem_padronizacao.csv,1898,260,E3_sem_preco,sem_padronizacao,5,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_05/validacao_sem_preco_sem_padronizacao.csv,211,260,E3_sem_preco,sem_padronizacao,5,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_05/treino_sem_preco_padronizado.csv,1898,260,E3_sem_preco,padronizado,5,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_05/validacao_sem_preco_padronizado.csv,211,260,E3_sem_preco,padronizado,5,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_05/treino_com_preco_sem_padronizacao.csv,1898,261,E4_com_preco,sem_padronizacao,5,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_05/validacao_com_preco_sem_padronizacao.csv,211,261,E4_com_preco,sem_padronizacao,5,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_05/treino_com_preco_padronizado.csv,1898,261,E4_com_preco,padronizado,5,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_05/validacao_com_preco_padronizado.csv,211,261,E4_com_preco,padronizado,5,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_06/treino_sem_preco_sem_padronizacao.csv,1899,262,E3_sem_preco,sem_padronizacao,6,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_06/validacao_sem_preco_sem_padronizacao.csv,210,262,E3_sem_preco,sem_padronizacao,6,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_06/treino_sem_preco_padronizado.csv,1899,262,E3_sem_preco,padronizado,6,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_06/validacao_sem_preco_padronizado.csv,210,262,E3_sem_preco,padronizado,6,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_06/treino_com_preco_sem_padronizacao.csv,1899,263,E4_com_preco,sem_padronizacao,6,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_06/validacao_com_preco_sem_padronizacao.csv,210,263,E4_com_preco,sem_padronizacao,6,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_06/treino_com_preco_padronizado.csv,1899,263,E4_com_preco,padronizado,6,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_06/validacao_com_preco_padronizado.csv,210,263,E4_com_preco,padronizado,6,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_07/treino_sem_preco_sem_padronizacao.csv,1899,259,E3_sem_preco,sem_padronizacao,7,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_07/validacao_sem_preco_sem_padronizacao.csv,210,259,E3_sem_preco,sem_padronizacao,7,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_07/treino_sem_preco_padronizado.csv,1899,259,E3_sem_preco,padronizado,7,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_07/validacao_sem_preco_padronizado.csv,210,259,E3_sem_preco,padronizado,7,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_07/treino_com_preco_sem_padronizacao.csv,1899,260,E4_com_preco,sem_padronizacao,7,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_07/validacao_com_preco_sem_padronizacao.csv,210,260,E4_com_preco,sem_padronizacao,7,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_07/treino_com_preco_padronizado.csv,1899,260,E4_com_preco,padronizado,7,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_07/validacao_com_preco_padronizado.csv,210,260,E4_com_preco,padronizado,7,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_08/treino_sem_preco_sem_padronizacao.csv,1899,259,E3_sem_preco,sem_padronizacao,8,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_08/validacao_sem_preco_sem_padronizacao.csv,210,259,E3_sem_preco,sem_padronizacao,8,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_08/treino_sem_preco_padronizado.csv,1899,259,E3_sem_preco,padronizado,8,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_08/validacao_sem_preco_padronizado.csv,210,259,E3_sem_preco,padronizado,8,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_08/treino_com_preco_sem_padronizacao.csv,1899,260,E4_com_preco,sem_padronizacao,8,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_08/validacao_com_preco_sem_padronizacao.csv,210,260,E4_com_preco,sem_padronizacao,8,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_08/treino_com_preco_padronizado.csv,1899,260,E4_com_preco,padronizado,8,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_08/validacao_com_preco_padronizado.csv,210,260,E4_com_preco,padronizado,8,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_09/treino_sem_preco_sem_padronizacao.csv,1899,263,E3_sem_preco,sem_padronizacao,9,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_09/validacao_sem_preco_sem_padronizacao.csv,210,263,E3_sem_preco,sem_padronizacao,9,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_09/treino_sem_preco_padronizado.csv,1899,263,E3_sem_preco,padronizado,9,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_09/validacao_sem_preco_padronizado.csv,210,263,E3_sem_preco,padronizado,9,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_09/treino_com_preco_sem_padronizacao.csv,1899,264,E4_com_preco,sem_padronizacao,9,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_09/validacao_com_preco_sem_padronizacao.csv,210,264,E4_com_preco,sem_padronizacao,9,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_09/treino_com_preco_padronizado.csv,1899,264,E4_com_preco,padronizado,9,CV: transformações ajustadas somente no treino deste fold.
+validacao_cruzada/fold_09/validacao_com_preco_padronizado.csv,210,264,E4_com_preco,padronizado,9,CV: transformações ajustadas somente no treino deste fold.

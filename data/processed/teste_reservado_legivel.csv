@@ -1,0 +1,529 @@
+﻿product_id,family_id,brand_name,primary_category,secondary_category,tertiary_category,unidade,quantidade_padronizada,preco_por_unidade,price_usd,highlights,y
+P04897543,familia_P04897543,Fenty Beauty by Rihanna,Makeup,Face,Face Primer,mL,32.0,1.125,36.0,[],0
+P109906,familia_P109906,Laura Mercier,Makeup,Lip,Lip Gloss,mL,5.5,5.2727272727272725,29.0,"[""hydrating"", ""liquid formula"", ""long-wearing"", ""medium coverage"", ""satin finish"", ""shimmer finish""]",1
+P11487778,familia_P11487778,Rare Beauty by Selena Gomez,Makeup,Lip,Lip Balm & Treatment,g,2.8,5.714285714285714,16.0,"[""cream formula"", ""hydrating"", ""light coverage"", ""radiant finish"", ""vegan"", ""without parabens""]",0
+P122694,familia_P122694,CLINIQUE,Makeup,Face,Concealer,mL,9.0,2.888888888888889,26.0,[],0
+P122751,familia_P122751,CLINIQUE,Makeup,Lip,Lipstick,g,2.0,11.5,23.0,[],0
+P122765,familia_P122765,CLINIQUE,Makeup,Eye,Eyeliner,g,0.28,82.14285714285714,23.0,[],0
+P122774,familia_P122774,CLINIQUE,Skincare,Eye Care,Eye Creams & Treatments,mL,15.0,2.466666666666667,37.0,"[""fragrance free"", ""good for: dark circles"", ""without parabens"", ""without phthalates"", ""without sulfates sls & sles""]",0
+P122914,familia_P122914,CLINIQUE,Makeup,Face,Concealer,mL,1.5,18.666666666666668,28.0,[],0
+P151107,familia_P151107,MAKE UP FOR EVER,Makeup,Face,Concealer,mL,14.0,2.4285714285714284,34.0,"[""best for oily, combo, normal skin"", ""cream formula"", ""full coverage"", ""long-wearing"", ""matte finish""]",0
+P158509,familia_P158509,bareMinerals,Makeup,Cheek,Bronzer,g,0.85,29.411764705882355,25.0,"[""clean at sephora"", ""loose powder formula"", ""radiant finish"", ""vegan"", ""without parabens"", ""without silicones"", ""without sulfates sls & sles""]",1
+P173317,familia_P173317,Anastasia Beverly Hills,Makeup,Eye,Eyebrow,mL,2.5,8.4,21.0,[],0
+P173652,familia_P173652,Shiseido,Skincare,Moisturizers,Moisturizers,mL,50.0,1.7,85.0,"[""alcohol free"", ""best for dry, combo, normal skin"", ""good for: anti-aging"", ""good for: dryness"", ""hyaluronic acid"", ""without sulfates sls & sles""]",1
+P187202,familia_P187202,Anastasia Beverly Hills,Makeup,Eye,Eyebrow,g,9.0,2.4444444444444446,22.0,"[""full coverage"", ""long-wearing"", ""natural finish"", ""vegan""]",0
+P19267373,familia_P19267373,Smashbox,Makeup,Eye,Eye Palettes,g,7.6,4.2105263157894735,32.0,[],0
+P196524,familia_P196524,CLINIQUE,Skincare,Cleansers,Face Wash & Cleansers,g,147.0,0.1326530612244898,19.5,[],0
+P202935,familia_P202935,Shiseido,Skincare,Moisturizers,Moisturizers,mL,50.0,1.94,97.0,"[""good for: anti-aging"", ""good for: dryness"", ""good for: dullness/uneven texture"", ""good for: loss of firmness"", ""hyaluronic acid"", ""vitamin c""]",0
+P2043,familia_P2043,Evian,Skincare,Moisturizers,Mists & Essences,mL,150.0,0.0933333333333333,14.0,"[""clean at sephora"", ""hydrating""]",0
+P228204,familia_P228204,Buxom,Makeup,Eye,Mascara,mL,10.0,2.5,25.0,[],0
+P232902,familia_P232902,Kate Somerville,Skincare,Cleansers,Face Wash & Cleansers,mL,118.0,0.3728813559322034,44.0,[],0
+P236816,familia_P236816,Dior,Makeup,Lip,Lip Balm & Treatment,g,3.52,11.363636363636363,40.0,"[""hydrating"", ""satin finish"", ""without formaldehydes"", ""without parabens"", ""without silicones"", ""without sulfates sls & sles""]",0
+P238433,familia_P238433,Dior,Makeup,Eye,Eyebrow,g,0.085,364.7058823529412,31.0,[],1
+P244701,familia_P244701,CLINIQUE,Skincare,Masks,Face Masks,mL,100.0,0.29,29.0,[],0
+P244911,familia_P244911,Lancôme,Makeup,Lip,Lipstick,g,3.4,10.294117647058824,35.0,"[""hyaluronic acid"", ""hydrating"", ""long-wearing"", ""satin finish""]",1
+P264900,familia_P264900,Benefit Cosmetics,Makeup,Face,Face Primer,g,21.0,1.619047619047619,34.0,"[""best for oily, combo, normal skin"", ""community favorite"", ""good for: pores"", ""long-wearing"", ""matte finish""]",0
+P266126,familia_P266126,Rosebud Perfume Co.,Skincare,Lip Balms & Treatments,,g,14.2,0.4929577464788732,7.0,"[""clean at sephora"", ""hydrating""]",0
+P270543,familia_P270543,Bobbi Brown,Skincare,Moisturizers,Moisturizers,mL,50.0,1.32,66.0,"[""cream formula"", ""hydrating"", ""plumping"", ""without parabens"", ""without phthalates"", ""without sulfates sls & sles""]",0
+P274001,familia_P274001,fresh,Makeup,Lip,Lip Balm & Treatment,g,10.0,1.9,19.0,"[""clean at sephora"", ""good for: dryness"", ""good for: dullness/uneven texture"", ""without parabens"", ""without phthalates""]",0
+P279113,familia_P279113,CLINIQUE,Makeup,Lip,Lip Balm & Treatment,g,3.0,7.0,21.0,[],0
+P282920,familia_P282920,CLINIQUE,Skincare,Treatments,Face Serums,mL,30.0,1.8333333333333333,55.0,[],0
+P282935,familia_P282935,Algenist,Skincare,Moisturizers,Moisturizers,mL,60.0,1.5666666666666669,94.0,[],0
+P284701,familia_P284701,Smashbox,Makeup,Eye,Mascara,mL,9.56,2.928870292887029,28.0,"[""cruelty-free"", ""gluten free"", ""lengthening"", ""volumizing"", ""without parabens"", ""without phthalates""]",0
+P2855,familia_P2855,NARS,Makeup,Cheek,Blush,g,4.8,6.666666666666667,32.0,[],1
+P286513,familia_P286513,SEPHORA COLLECTION,Makeup,Eye,Eyebrow,g,0.08,150.0,12.0,"[""clean at sephora"", ""long-wearing"", ""medium coverage"", ""natural finish"", ""waterproof""]",0
+P297516,familia_P297516,Origins,Skincare,Cleansers,Face Wash & Cleansers,mL,150.0,0.18,27.0,"[""best for combination skin"", ""community favorite"", ""oil free"", ""vegan""]",0
+P297524,familia_P297524,Origins,Skincare,Masks,Face Masks,mL,30.0,0.5666666666666667,17.0,"[""best for oily, combo, normal skin"", ""clean at sephora"", ""good for: pores"", ""vegan""]",0
+P297551,familia_P297551,Origins,Skincare,Masks,Face Masks,mL,75.0,0.4266666666666667,32.0,"[""best for oily skin"", ""clean at sephora""]",0
+P302900,familia_P302900,CLINIQUE,Skincare,Treatments,Face Serums,mL,30.0,1.7666666666666666,53.0,[],0
+P310018,familia_P310018,tarte,Makeup,Face,Face Primer,mL,30.0,1.0666666666666669,32.0,[],0
+P375849,familia_P375849,SK-II,Skincare,Moisturizers,Mists & Essences,mL,230.0,1.065217391304348,245.0,"[""aha/glycolic acid"", ""allure 2020 best of beauty award winner"", ""good for: dryness"", ""good for: pores"", ""lactic acid"", ""salicylic acid""]",0
+P376135,familia_P376135,Lancôme,Skincare,Moisturizers,Moisturizers,mL,76.0,2.1052631578947367,160.0,"[""best for dry, combo, normal skin"", ""good for: anti-aging"", ""good for: dryness"", ""good for: loss of firmness"", ""hyaluronic acid"", ""without formaldehydes""]",0
+P378111,familia_P378111,Too Faced,Makeup,Lip,Lip Gloss,mL,4.0,7.25,29.0,"[""high shine finish"", ""hydrating"", ""liquid formula"", ""plumping""]",0
+P379096,familia_P379096,Hourglass,Makeup,Lip,Lip Balm & Treatment,mL,7.5,7.2,54.0,[],0
+P379705,familia_P379705,Tata Harper,Skincare,Moisturizers,Mists & Essences,mL,50.0,1.52,76.0,"[""clean at sephora"", ""cruelty-free"", ""good for: dark circles"", ""good for: dryness"", ""hyaluronic acid"", ""vegan""]",0
+P379709,familia_P379709,Tata Harper,Skincare,Moisturizers,Moisturizers,mL,50.0,2.6,130.0,"[""clean at sephora"", ""cruelty-free"", ""good for: anti-aging"", ""good for: dryness"", ""hyaluronic acid"", ""vegan""]",0
+P379925,familia_P379925,MAKE UP FOR EVER,Makeup,Eye,Mascara,mL,6.8,3.6764705882352944,25.0,[],0
+P379945,familia_P379945,Estée Lauder,Makeup,Eye,Mascara,mL,8.0,3.75,30.0,"[""curling"", ""lengthening"", ""volumizing""]",0
+P380027,familia_P380027,Estée Lauder,Skincare,Cleansers,Face Wash & Cleansers,mL,150.0,0.2,30.0,"[""best for dry, combo, normal skin"", ""good for: pores""]",0
+P381155,familia_P381155,SEPHORA COLLECTION,Makeup,Face,Foundation,mL,74.0,0.2702702702702703,20.0,[],0
+P381306,familia_P381306,Urban Decay,Makeup,Eye,Eye Primer,mL,10.0,2.7,27.0,"[""good for: anti-aging"", ""hydrating"", ""long-wearing"", ""vegan""]",0
+P382504,familia_P382504,CLINIQUE,Makeup,Face,Face Primer,mL,30.0,1.1333333333333333,34.0,[],0
+P383308,familia_P383308,Kate Somerville,Skincare,Eye Care,Eye Creams & Treatments,mL,15.0,6.533333333333333,98.0,[],0
+P384778,familia_P384778,fresh,Skincare,Eye Care,Eye Creams & Treatments,mL,15.0,4.533333333333333,68.0,"[""best for dry, combo, normal skin"", ""clean at sephora"", ""good for: dark circles"", ""hyaluronic acid"", ""without parabens"", ""without sulfates sls & sles""]",0
+P385760,familia_P385760,tarte,Makeup,Face,Setting Spray & Powder,g,7.0,5.0,35.0,[],0
+P388200,familia_P388200,Algenist,Skincare,Cleansers,Face Wash & Cleansers,mL,150.0,0.2533333333333333,38.0,[],0
+P388950,familia_P388950,NUDESTIX,Makeup,Eye,Mascara,mL,8.5,3.294117647058824,28.0,"[""lengthening"", ""long-wearing"", ""oil free"", ""vegan"", ""without parabens""]",0
+P392248,familia_P392248,Drunk Elephant,Skincare,Cleansers,Face Wash & Cleansers,g,120.0,0.2333333333333333,28.0,"[""clean at sephora"", ""good for: dryness""]",0
+P393411,familia_P393411,Armani Beauty,Makeup,Lip,Liquid Lipstick,mL,6.6,6.818181818181818,45.0,"[""cream formula"", ""full coverage"", ""long-wearing"", ""matte finish""]",0
+P393501,familia_P393501,CLINIQUE,Skincare,Treatments,Blemish & Acne Treatments,mL,125.0,0.188,23.5,[],0
+P393633,familia_P393633,CLINIQUE,Makeup,Face,Contour,g,6.0,4.833333333333333,29.0,[],0
+P394702,familia_P394702,Origins,Skincare,Eye Care,Eye Creams & Treatments,mL,15.0,3.8666666666666663,58.0,"[""clean at sephora"", ""good for: anti-aging"", ""vegan""]",0
+P396240,familia_P396240,Dior,Makeup,Eye,Mascara,mL,10.0,2.95,29.5,"[""lengthening"", ""long-wearing"", ""volumizing""]",0
+P397517,familia_P397517,Too Faced,Makeup,Face,Foundation,mL,30.0,1.5,45.0,"[""community favorite"", ""hydrating"", ""long-wearing"", ""medium coverage"", ""natural finish"", ""vegan""]",0
+P397615,familia_P397615,Yves Saint Laurent,Makeup,Face,Face Primer,mL,30.0,1.8666666666666667,56.0,"[""community favorite"", ""liquid formula"", ""radiant finish"", ""without formaldehydes"", ""without parabens"", ""without sulfates sls & sles""]",0
+P39784685,familia_P39784685,Fenty Beauty by Rihanna,Makeup,Face,Setting Spray & Powder,mL,8.5,4.235294117647059,36.0,"[""long-wearing"", ""matte finish""]",1
+P397890,familia_P397890,Origins,Skincare,Masks,Face Masks,mL,75.0,0.4266666666666667,32.0,[],1
+P398001,familia_P398001,SEPHORA COLLECTION,Makeup,Eye,Eyeliner,mL,0.55,25.454545454545453,14.0,[],0
+P398717,familia_P398717,CLINIQUE,Skincare,Moisturizers,Moisturizers,mL,50.0,0.65,32.5,[],0
+P399934,familia_P399934,Estée Lauder,Skincare,Moisturizers,Night Creams,mL,50.0,1.26,63.0,[],0
+P400625,familia_P400625,Bobbi Brown,Makeup,Lip,Lipstick,g,3.8,10.526315789473683,40.0,"[""hydrating"", ""long-wearing"", ""satin finish""]",0
+P404169,familia_P404169,Algenist,Skincare,Eye Care,Eye Creams & Treatments,mL,15.0,4.666666666666667,70.0,[],0
+P404706,familia_P404706,Hourglass,Makeup,Face,Highlighter,g,4.53,9.933774834437086,45.0,[],0
+P404795,familia_P404795,MILK MAKEUP,Skincare,Moisturizers,Moisturizers,g,30.0,0.9333333333333332,28.0,"[""clean at sephora"", ""gluten free"", ""hydrating"", ""vegan""]",0
+P405286,familia_P405286,CLINIQUE,Skincare,Moisturizers,Moisturizers,mL,60.0,1.0666666666666669,64.0,[],0
+P405599,familia_P405599,tarte,Skincare,Moisturizers,Moisturizers,mL,50.0,0.78,39.0,"[""best for dry, combo, normal skin"", ""good for: dryness"", ""good for: loss of firmness"", ""hyaluronic acid"", ""hydrating"", ""vegan""]",0
+P405601,familia_P405601,tarte,Makeup,Lip,Lip Balm & Treatment,g,2.8,6.785714285714287,19.0,"[""hydrating"", ""vegan"", ""without mineral oil"", ""without parabens"", ""without phthalates""]",0
+P405944,familia_P405944,Shiseido,Skincare,Sunscreen,Face Sunscreen,mL,100.0,0.42,42.0,[],0
+P406529,familia_P406529,Estée Lauder,Skincare,Cleansers,Face Wash & Cleansers,mL,74.0,0.6486486486486487,48.0,[],1
+P406942,familia_P406942,Clarins,Skincare,Moisturizers,Night Creams,mL,47.0,1.319148936170213,62.0,"[""best for oily, combo, normal skin"", ""good for: anti-aging"", ""good for: dryness"", ""good for: dullness/uneven texture"", ""without mineral oil"", ""without parabens""]",0
+P408218,familia_P408218,Benefit Cosmetics,Makeup,Eye,Eyebrow,g,0.34,73.52941176470588,25.0,[],0
+P408678,familia_P408678,GUERLAIN,Skincare,Treatments,Face Serums,mL,15.0,2.1333333333333333,32.0,"[""best for normal skin"", ""clean at sephora"", ""good for: dark circles"", ""good for: dullness/uneven texture""]",0
+P410532,familia_P410532,Hourglass,Makeup,Face,Foundation,g,7.0,7.0,49.0,"[""cruelty-free"", ""full coverage"", ""long-wearing"", ""natural finish"", ""stick formula"", ""vegan""]",0
+P411387,familia_P411387,Youth To The People,Skincare,Cleansers,Face Wash & Cleansers,mL,237.0,0.1645569620253164,39.0,"[""allure 2021 best of beauty award winner"", ""best for oily, combo, normal skin"", ""good for: pores"", ""refill available"", ""vegan"", ""without sulfates sls & sles""]",0
+P411388,familia_P411388,Youth To The People,Skincare,Moisturizers,Moisturizers,mL,59.0,0.8135593220338984,48.0,"[""best for oily, combo, normal skin"", ""clean + planet positive"", ""good for: pores"", ""hyaluronic acid"", ""hydrating"", ""plumping""]",0
+P411397,familia_P411397,IT Cosmetics,Makeup,Eye,Eyebrow,g,0.16,156.25,25.0,"[""long-wearing"", ""waterproof""]",0
+P411826,familia_P411826,Natasha Denona,Makeup,Eye,Eye Palettes,g,12.5,3.84,48.0,[],0
+P411848,familia_P411848,ILIA,Makeup,Cheek,Blush,g,4.5,8.0,36.0,"[""clean at sephora"", ""fragrance free"", ""gluten free"", ""hydrating"", ""natural finish""]",0
+P411850,familia_P411850,ILIA,Makeup,Lip,Lipstick,g,4.0,7.0,28.0,"[""clean at sephora"", ""gluten free"", ""good for: dryness"", ""hydrating"", ""natural finish""]",0
+P413326,familia_P413326,Tatcha,Skincare,Lip Balms & Treatments,,g,6.0,5.0,30.0,"[""clean at sephora"", ""cruelty-free"", ""good for: anti-aging"", ""good for: dryness"", ""vegan""]",0
+P414160,familia_P414160,Wander Beauty,Makeup,Eye,Mascara,g,3.5,3.4285714285714284,12.0,"[""allure 2020 best of beauty award winner"", ""curling"", ""long-wearing"", ""volumizing"", ""without parabens""]",0
+P415237,familia_P415237,First Aid Beauty,Skincare,Moisturizers,Moisturizers,mL,50.0,0.64,32.0,"[""best for normal skin"", ""clean at sephora"", ""cruelty-free"", ""oil free"", ""radiant finish"", ""vegan""]",0
+P415438,familia_P415438,SEPHORA COLLECTION,Makeup,Lip,Lip Balm & Treatment,g,3.5,2.0,7.0,[],0
+P415701,familia_P415701,Peter Thomas Roth,Skincare,Moisturizers,Moisturizers,mL,50.0,1.08,54.0,"[""alcohol free"", ""best for dry, combo, normal skin"", ""fragrance free"", ""good for: dryness"", ""hyaluronic acid"", ""oil free""]",0
+P415773,familia_P415773,CLINIQUE,Skincare,Sunscreen,Face Sunscreen,mL,30.0,0.7666666666666667,23.0,[],0
+P415984,familia_P415984,tarte,Makeup,Eye,Eyeliner,mL,0.21,104.76190476190476,22.0,[],0
+P416222,familia_P416222,TOM FORD,Makeup,Lip,Lipstick,mL,2.96,19.93243243243243,59.0,"[""full coverage"", ""long-wearing"", ""matte finish"", ""vitamin c"", ""without parabens"", ""without sulfates sls & sles""]",1
+P416560,familia_P416560,Biossance,Skincare,Cleansers,Face Wash & Cleansers,mL,200.0,0.16,32.0,"[""best for dry, combo, normal skin"", ""clean + planet positive"", ""cruelty-free"", ""fragrance free"", ""good for: dryness"", ""vegan""]",0
+P416785,familia_P416785,Armani Beauty,Makeup,Face,Foundation,mL,30.0,2.3,69.0,[],0
+P417114,familia_P417114,La Mer,Skincare,Cleansers,Face Wash & Cleansers,mL,200.0,0.475,95.0,[],0
+P417171,familia_P417171,MAKE UP FOR EVER,Makeup,Face,Setting Spray & Powder,g,6.2,6.290322580645161,39.0,[],0
+P417174,familia_P417174,MAKE UP FOR EVER,Makeup,Face,Face Primer,mL,12.0,3.4166666666666665,41.0,[],0
+P417243,familia_P417243,La Mer,Skincare,Cleansers,Toners,mL,200.0,0.475,95.0,[],0
+P418624,familia_P418624,KORA Organics,Skincare,Moisturizers,Face Oils,mL,30.0,2.4,72.0,"[""allure 2017 best of beauty award winner"", ""clean + planet positive"", ""good for: damage"", ""good for: dryness"", ""good for: dullness/uneven texture"", ""plumping""]",0
+P418872,familia_P418872,OLEHENRIKSEN,Skincare,Cleansers,Exfoliators,g,85.0,0.4117647058823529,35.0,"[""aha/glycolic acid"", ""good for: dullness/uneven texture"", ""good for: pores"", ""lactic acid"", ""vegan"", ""without parabens""]",1
+P420163,familia_P420163,Buxom,Makeup,Lip,Lip Balm & Treatment,g,4.8,3.9583333333333335,19.0,"[""cruelty-free"", ""light coverage"", ""plumping"", ""without mineral oil"", ""without parabens""]",0
+P420204,familia_P420204,Anastasia Beverly Hills,Makeup,Face,Highlighter,mL,20.0,1.25,25.0,[],0
+P420224,familia_P420224,Caudalie,Skincare,Moisturizers,Mists & Essences,mL,150.0,0.3933333333333333,59.0,"[""aha/glycolic acid"", ""best for dry skin"", ""clean + planet positive"", ""good for: dark spots"", ""good for: dullness/uneven texture"", ""vegan""]",0
+P420231,familia_P420231,tarte,Makeup,Eye,Eyeliner,mL,1.4,15.714285714285715,22.0,[],0
+P420232,familia_P420232,tarte,Makeup,Eye,Eyebrow,mL,5.0,3.8,19.0,[],0
+P420440,familia_P420440,SEPHORA COLLECTION,Makeup,Face,Foundation,g,11.6,1.7241379310344829,20.0,[],0
+P420491,familia_P420491,Grande Cosmetics,Makeup,Eye,Mascara,g,6.0,4.166666666666667,25.0,"[""cruelty-free"", ""hyaluronic acid"", ""lengthening"", ""without parabens""]",0
+P421441,familia_P421441,lilah b.,Makeup,Face,Setting Spray & Powder,mL,30.0,1.6,48.0,"[""best for dry, combo, normal skin"", ""clean at sephora"", ""gluten free"", ""hydrating"", ""vegan""]",0
+P421997,familia_P421997,Kiehl's Since 1851,Skincare,Cleansers,Toners,mL,250.0,0.188,47.0,"[""alcohol free"", ""best for oily, combo, normal skin"", ""clean at sephora"", ""good for: dullness/uneven texture"", ""good for: redness"", ""without parabens""]",0
+P421998,familia_P421998,Kiehl's Since 1851,Skincare,Treatments,Face Serums,mL,30.0,1.8666666666666667,56.0,"[""clean at sephora"", ""community favorite"", ""good for: anti-aging"", ""good for: dryness"", ""good for: dullness/uneven texture""]",0
+P422002,familia_P422002,Kiehl's Since 1851,Skincare,Masks,Face Masks,mL,125.0,0.36,45.0,"[""clean at sephora"", ""good for: acne/blemishes"", ""good for: dullness/uneven texture"", ""good for: pores"", ""without parabens""]",1
+P422007,familia_P422007,Kiehl's Since 1851,Skincare,Cleansers,Face Wash & Cleansers,mL,230.0,0.1304347826086956,30.0,"[""best for dry, combo, normal skin"", ""without parabens""]",0
+P422248,familia_P422248,Kiehl's Since 1851,Skincare,Cleansers,Face Wash & Cleansers,mL,150.0,0.1866666666666666,28.0,"[""best for dry, combo, normal skin"", ""clean at sephora"", ""without parabens""]",0
+P422428,familia_P422428,Lancôme,Skincare,Moisturizers,Moisturizers,mL,50.0,1.14,57.0,[],0
+P422649,familia_P422649,Estée Lauder,Skincare,Moisturizers,Moisturizers,mL,50.0,2.2,110.0,"[""best for dry, combo, normal skin"", ""good for: anti-aging"", ""good for: dryness"", ""good for: loss of firmness""]",0
+P423130,familia_P423130,Dermalogica,Skincare,Masks,Face Masks,mL,75.0,0.8666666666666667,65.0,"[""cruelty-free"", ""good for: dark circles"", ""good for: dullness/uneven texture"", ""good for: loss of firmness"", ""lactic acid"", ""vegan""]",0
+P423134,familia_P423134,Dermalogica,Skincare,Eye Care,Eye Creams & Treatments,mL,15.0,4.6,69.0,"[""cruelty-free"", ""good for: dark circles"", ""good for: loss of firmness"", ""vegan"", ""vitamin c"", ""without sulfates sls & sles""]",0
+P423136,familia_P423136,Dermalogica,Skincare,Cleansers,Face Wash & Cleansers,mL,250.0,0.168,42.0,"[""best for oily, combo, normal skin"", ""cruelty-free"", ""good for: pores"", ""vegan"", ""without parabens"", ""without sulfates sls & sles""]",1
+P423150,familia_P423150,Dermalogica,Skincare,Cleansers,Toners,mL,250.0,0.172,43.0,[],0
+P424986,familia_P424986,TAN-LUXE,Skincare,Self Tanners,For Body,mL,200.0,0.19,38.0,"[""cruelty-free"", ""good for: dullness/uneven texture"", ""good for: loss of firmness"", ""hydrating"", ""radiant finish"", ""without parabens""]",0
+P424988,familia_P424988,TAN-LUXE,Skincare,Self Tanners,For Face,mL,30.0,1.6666666666666667,50.0,"[""allure 2020 best of beauty award winner"", ""cruelty-free"", ""customizable"", ""good for: dullness/uneven texture"", ""hydrating"", ""without parabens""]",0
+P427411,familia_P427411,The Ordinary,Skincare,Treatments,Face Serums,mL,30.0,0.37,11.1,"[""alcohol free"", ""community favorite"", ""gluten free"", ""oil free"", ""vegan""]",0
+P427415,familia_P427415,The Ordinary,Skincare,Moisturizers,Face Oils,mL,30.0,0.3633333333333333,10.9,"[""alcohol free"", ""gluten free"", ""vegan"", ""without silicones""]",0
+P427416,familia_P427416,The Ordinary,Skincare,Treatments,Face Serums,mL,30.0,0.2966666666666667,8.9,"[""alcohol free"", ""community favorite"", ""good for: dark circles"", ""oil free"", ""vegan""]",0
+P427419,familia_P427419,The Ordinary,Skincare,Treatments,Face Serums,mL,60.0,0.2616666666666666,15.7,"[""allure 2019 best of beauty award winner"", ""community favorite"", ""hyaluronic acid"", ""vegan"", ""without silicones""]",0
+P427421,familia_P427421,Drunk Elephant,Skincare,Moisturizers,Moisturizers,mL,50.0,1.36,68.0,"[""clean at sephora"", ""good for: anti-aging"", ""good for: dryness"", ""good for: dullness/uneven texture"", ""good for: loss of firmness"", ""refill available""]",0
+P427527,familia_P427527,Hourglass,Makeup,Face,Highlighter,g,6.1,7.540983606557377,46.0,"[""allure 2019 best of beauty award winner"", ""cruelty-free"", ""vegan""]",1
+P427536,familia_P427536,Tatcha,Skincare,Cleansers,Face Wash & Cleansers,mL,150.0,0.2666666666666666,40.0,"[""allure 2020 best of beauty award winner"", ""best for oily, combo, normal skin"", ""clean at sephora"", ""good for: pores"", ""oil free""]",0
+P427722,familia_P427722,lilah b.,Makeup,Face,Highlighter,mL,2.5,12.8,32.0,"[""clean at sephora"", ""cream formula"", ""gluten free"", ""long-wearing"", ""radiant finish""]",0
+P428119,familia_P428119,INC.redible,Makeup,Lip,Lip Gloss,mL,3.48,3.735632183908046,13.0,[],0
+P428255,familia_P428255,Dior,Skincare,Treatments,Face Serums,mL,30.0,3.6666666666666665,110.0,"[""aha/glycolic acid"", ""good for: dark spots"", ""good for: dullness/uneven texture"", ""vitamin c"", ""without parabens"", ""without sulfates sls & sles""]",0
+P428416,familia_P428416,Farmacy,Skincare,Lip Balms & Treatments,,g,3.4,3.5294117647058822,12.0,"[""clean + planet positive"", ""cruelty-free"", ""good for: dryness"", ""good for: dullness/uneven texture"", ""hydrating"", ""natural finish""]",0
+P429008,familia_P429008,stila,Makeup,Eye,Eyeliner,mL,0.5,48.0,24.0,"[""liquid formula"", ""long-wearing"", ""satin finish"", ""waterproof""]",0
+P429021,familia_P429021,Smashbox,Makeup,Eye,Mascara,mL,10.0,2.8,28.0,"[""cruelty-free"", ""lengthening"", ""long-wearing"", ""volumizing"", ""without parabens"", ""without phthalates""]",0
+P429050,familia_P429050,Laura Mercier,Makeup,Face,Concealer,mL,7.0,4.714285714285714,33.0,"[""full coverage"", ""hydrating"", ""liquid formula"", ""long-wearing"", ""natural finish""]",0
+P429242,familia_P429242,Shiseido,Skincare,Sunscreen,Face Sunscreen,g,20.0,1.5,30.0,"[""allure 2021 best of beauty award winner"", ""spf"", ""without parabens"", ""without phthalates""]",1
+P429430,familia_P429430,Dior,Makeup,Eye,Mascara,g,5.2,5.6730769230769225,29.5,[],0
+P429508,familia_P429508,COOLA,Skincare,Self Tanners,For Body,mL,100.0,0.46,46.0,[],0
+P429515,familia_P429515,Drunk Elephant,Skincare,Eye Care,Eye Creams & Treatments,mL,15.0,4.266666666666667,64.0,[],0
+P429637,familia_P429637,La Mer,Skincare,Moisturizers,Moisturizers,mL,30.0,6.666666666666667,200.0,"[""best for oily skin"", ""good for: dullness/uneven texture"", ""without parabens"", ""without phthalates"", ""without sulfates sls & sles""]",0
+P429661,familia_P429661,Dr. Brandt Skincare,Skincare,Treatments,Face Serums,g,50.0,1.0,50.0,[],0
+P429676,familia_P429676,Dior,Skincare,Eye Care,Eye Creams & Treatments,mL,15.0,4.0,60.0,[],0
+P429903,familia_P429903,MILK MAKEUP,Makeup,Eye,Mascara,mL,8.0,3.5,28.0,"[""clean at sephora"", ""community favorite"", ""cruelty-free"", ""vegan"", ""volumizing"", ""without parabens""]",0
+P429954,familia_P429954,Tata Harper,Skincare,Cleansers,Face Wash & Cleansers,mL,125.0,0.704,88.0,"[""aha/glycolic acid"", ""best for oily skin"", ""clean at sephora"", ""good for: acne/blemishes"", ""salicylic acid"", ""vegan""]",0
+P430124,familia_P430124,GUERLAIN,Makeup,Cheek,Bronzer,g,10.0,5.9,59.0,[],0
+P430238,familia_P430238,Hourglass,Makeup,Face,Concealer,mL,3.2,11.25,36.0,"[""cruelty-free""]",0
+P431511,familia_P431511,Lancôme,Makeup,Lip,Lipstick,mL,8.0,4.0,32.0,"[""high shine finish"", ""hydrating"", ""long-wearing"", ""without formaldehydes"", ""without parabens"", ""without sulfates sls & sles""]",0
+P432242,familia_P432242,CLINIQUE,Skincare,Cleansers,Exfoliators,mL,125.0,0.212,26.5,[],0
+P432262,familia_P432262,St. Tropez,Skincare,Self Tanners,For Face,mL,80.0,0.4125,33.0,"[""allure 2020 best of beauty award winner"", ""cruelty-free"", ""hyaluronic acid"", ""light coverage"", ""natural finish"", ""vegan""]",0
+P433435,familia_P433435,IT Cosmetics,Skincare,Moisturizers,BB & CC Creams,mL,32.0,1.375,44.0,"[""cream formula"", ""full coverage"", ""good for: anti-aging"", ""matte finish"", ""spf""]",0
+P433809,familia_P433809,Hourglass,Makeup,Eye,Mascara,g,9.4,3.404255319148936,32.0,"[""cruelty-free"", ""lengthening"", ""vegan"", ""volumizing"", ""without parabens""]",0
+P433864,familia_P433864,Charlotte Tilbury,Makeup,Lip,Lip Gloss,mL,3.5,7.142857142857143,25.0,[],0
+P433975,familia_P433975,Naturally Serious,Skincare,Eye Care,Eye Creams & Treatments,mL,20.0,1.3,26.0,"[""clean at sephora"", ""cruelty-free"", ""good for: anti-aging"", ""good for: dark circles"", ""good for: dryness"", ""hyaluronic acid""]",0
+P434015,familia_P434015,Jouer Cosmetics,Makeup,Face,Foundation,mL,20.0,1.9,38.0,[],0
+P434104,familia_P434104,Charlotte Tilbury,Makeup,Face,Highlighter,mL,30.0,1.6333333333333333,49.0,"[""community favorite"", ""liquid formula"", ""radiant finish"", ""without parabens""]",0
+P434361,familia_P434361,Origins,Skincare,Moisturizers,Night Creams,mL,50.0,1.04,52.0,"[""aha/glycolic acid"", ""clean at sephora"", ""vegan""]",0
+P434566,familia_P434566,Natasha Denona,Makeup,Face,Foundation,mL,28.0,1.6071428571428572,45.0,[],0
+P435416,familia_P435416,Shiseido,Makeup,Lip,Lipstick,g,1.6,16.25,26.0,"[""full coverage"", ""long-wearing"", ""satin finish"", ""without parabens"", ""without phthalates""]",1
+P437097,familia_P437097,MILK MAKEUP,Makeup,Cheek,Blush,g,6.0,4.0,24.0,"[""clean at sephora"", ""cream formula"", ""cruelty-free"", ""natural finish"", ""vegan"", ""without parabens""]",0
+P437367,familia_P437367,Wander Beauty,Makeup,Face,Foundation,mL,30.0,1.3333333333333333,40.0,"[""liquid formula"", ""long-wearing"", ""medium coverage"", ""natural finish"", ""vegan""]",0
+P438620,familia_P438620,SEPHORA COLLECTION,Skincare,Moisturizers,Moisturizers,mL,50.0,0.36,18.0,"[""best for dry, combo, normal skin"", ""clean + planet positive"", ""fragrance free"", ""good for: dryness"", ""vegan""]",1
+P439652,familia_P439652,MAKE UP FOR EVER,Makeup,Face,Concealer,mL,5.0,6.0,30.0,"[""best for dry, combo, normal skin"", ""cream formula"", ""long-wearing"", ""medium coverage"", ""natural finish""]",0
+P439937,familia_P439937,Smashbox,Makeup,Lip,Lip Gloss,mL,10.0,2.5,25.0,"[""vegan""]",0
+P440305,familia_P440305,Kate Somerville,Skincare,Cleansers,Face Wash & Cleansers,mL,120.0,0.3666666666666666,44.0,[],1
+P440482,familia_P440482,Mario Badescu,Skincare,Moisturizers,Mists & Essences,mL,118.0,0.059322033898305,7.0,"[""oil free"", ""vegan"", ""without sulfates sls & sles""]",0
+P440484,familia_P440484,Mario Badescu,Skincare,Moisturizers,Mists & Essences,mL,118.0,0.059322033898305,7.0,"[""vegan"", ""without parabens"", ""without phthalates"", ""without sulfates sls & sles""]",0
+P440485,familia_P440485,Mario Badescu,Skincare,Cleansers,Face Wash & Cleansers,mL,236.0,0.059322033898305,14.0,"[""cruelty-free"", ""vegan"", ""without phthalates"", ""without sulfates sls & sles""]",0
+P440486,familia_P440486,Mario Badescu,Skincare,Cleansers,Toners,mL,236.0,0.0762711864406779,18.0,[],0
+P440493,familia_P440493,Mario Badescu,Skincare,Moisturizers,Moisturizers,mL,59.0,0.4745762711864407,28.0,[],0
+P440494,familia_P440494,Mario Badescu,Skincare,Treatments,Face Serums,mL,29.0,1.5517241379310345,45.0,"[""cruelty-free"", ""oil free"", ""vitamin c"", ""without parabens"", ""without phthalates"", ""without sulfates sls & sles""]",0
+P440499,familia_P440499,Mario Badescu,Skincare,Treatments,Face Serums,g,16.0,0.75,12.0,[],0
+P440500,familia_P440500,Mario Badescu,Skincare,Masks,Face Masks,g,56.0,0.3214285714285714,18.0,[],0
+P440504,familia_P440504,Summer Fridays,Skincare,Masks,Face Masks,g,64.0,0.84375,54.0,[],0
+P440967,familia_P440967,PAT McGRATH LABS,Makeup,Eye,Mascara,mL,8.0,4.0,32.0,[],0
+P441024,familia_P441024,KVD Beauty,Makeup,Face,Foundation,g,9.0,4.111111111111111,37.0,"[""full coverage"", ""pressed powder formula"", ""refill available"", ""vegan""]",0
+P441220,familia_P441220,First Aid Beauty,Skincare,Moisturizers,Face Oils,mL,30.0,1.2,36.0,"[""allure 2020 best of beauty award winner"", ""clean at sephora"", ""cruelty-free"", ""good for: dryness"", ""good for: redness""]",0
+P441306,familia_P441306,Estée Lauder,Makeup,Face,Foundation,g,12.0,4.0,48.0,"[""best for oily, combo, normal skin"", ""long-wearing"", ""matte finish"", ""medium coverage"", ""pressed powder formula""]",0
+P441312,familia_P441312,Dior,Makeup,Eye,Mascara,mL,10.0,2.95,29.5,"[""lengthening"", ""long-wearing"", ""volumizing""]",0
+P441874,familia_P441874,ILIA,Makeup,Face,Face Primer,mL,30.0,1.7333333333333334,52.0,"[""clean at sephora"", ""fragrance free"", ""oil free"", ""radiant finish"", ""vegan"", ""without silicones""]",0
+P441884,familia_P441884,Kosas,Makeup,Face,Foundation,mL,30.0,1.4,42.0,"[""allure 2019 best of beauty award winner"", ""clean + planet positive"", ""community favorite"", ""liquid formula"", ""medium coverage"", ""satin finish""]",0
+P442540,familia_P442540,Alpha-H,Skincare,Treatments,Face Serums,mL,25.0,2.6,65.0,"[""clean at sephora"", ""good for: anti-aging"", ""good for: dullness/uneven texture"", ""good for: loss of firmness"", ""retinol"", ""vegan""]",0
+P442589,familia_P442589,SEPHORA COLLECTION,Skincare,Masks,Face Masks,mL,50.0,0.16,8.0,[],0
+P442594,familia_P442594,SEPHORA COLLECTION,Skincare,Treatments,Face Serums,mL,30.0,0.6666666666666666,20.0,"[""best for dry, combo, normal skin"", ""clean + planet positive"", ""good for: dryness"", ""vegan"", ""vitamin c""]",0
+P442741,familia_P442741,Peter Thomas Roth,Skincare,Treatments,Face Serums,mL,30.0,4.166666666666667,125.0,[],0
+P442752,familia_P442752,The Ordinary,Skincare,Treatments,Face Serums,mL,30.0,1.03,30.9,"[""alcohol free"", ""gluten free"", ""oil free"", ""vegan"", ""without silicones""]",0
+P442755,familia_P442755,The Ordinary,Skincare,Treatments,Face Serums,mL,30.0,0.3333333333333333,10.0,"[""fragrance free"", ""gluten free"", ""good for: dark spots"", ""vegan"", ""without parabens"", ""without sulfates sls & sles""]",0
+P442792,familia_P442792,tarte,Makeup,Face,Foundation,mL,30.0,1.3333333333333333,40.0,[],0
+P442793,familia_P442793,Dior,Makeup,Cheek,Blush,g,6.7,6.716417910447761,45.0,[],1
+P442836,familia_P442836,Skinfix,Skincare,Cleansers,Face Wash & Cleansers,mL,177.0,0.1694915254237288,30.0,"[""allure 2018 best of beauty award winner"", ""clean + planet positive"", ""fragrance free"", ""gluten free"", ""hydrating"", ""vegan""]",1
+P442860,familia_P442860,Algenist,Skincare,Moisturizers,Moisturizers,mL,50.0,0.8,40.0,[],0
+P443307,familia_P443307,MILK MAKEUP,Makeup,Eye,Mascara,mL,3.5,4.285714285714286,15.0,"[""clean at sephora"", ""vegan"", ""volumizing"", ""waterproof"", ""without parabens""]",0
+P443317,familia_P443317,SEPHORA COLLECTION,Makeup,Lip,Liquid Lipstick,mL,5.0,3.0,15.0,[],0
+P443328,familia_P443328,SEPHORA COLLECTION,Makeup,Eye,Eyeliner,mL,0.4,35.0,14.0,"[""liquid formula"", ""long-wearing"", ""satin finish"", ""waterproof"", ""without parabens""]",0
+P443366,familia_P443366,Dermalogica,Skincare,Moisturizers,Moisturizers,mL,50.0,1.38,69.0,[],0
+P443376,familia_P443376,Shiseido,Skincare,Moisturizers,Moisturizers,mL,75.0,1.4666666666666666,110.0,"[""best for dry, combo, normal skin"", ""best for oily, combo, normal skin"", ""good for: dark spots"", ""good for: dryness"", ""good for: dullness/uneven texture"", ""vitamin c""]",0
+P443623,familia_P443623,PATRICK TA,Makeup,Lip,Lip Gloss,mL,7.0,3.7142857142857135,26.0,"[""high shine finish"", ""vegan""]",1
+P443764,familia_P443764,Kosas,Makeup,Lip,Lip Balm & Treatment,g,5.0,3.6,18.0,"[""clean + planet positive"", ""cruelty-free"", ""good for: dryness"", ""hyaluronic acid"", ""hydrating"", ""plumping""]",0
+P443834,familia_P443834,The INKEY List,Skincare,Moisturizers,Face Oils,mL,30.0,0.3996666666666666,11.99,"[""allure 2019 best of beauty award winner"", ""clean at sephora"", ""cruelty-free"", ""good for: acne/blemishes"", ""good for: dark spots"", ""good for: dullness/uneven texture""]",0
+P444216,familia_P444216,Naturally Serious,Skincare,Moisturizers,Moisturizers,mL,50.0,0.74,37.0,"[""best for dry, combo, normal skin"", ""clean at sephora"", ""cruelty-free"", ""good for: anti-aging"", ""good for: dryness"", ""good for: loss of firmness""]",0
+P444446,familia_P444446,Melt Cosmetics,Makeup,Eye,Eye Palettes,g,20.7,2.8019323671497585,58.0,"[""matte finish"", ""metallic finish"", ""pressed powder formula"", ""vegan"", ""without parabens""]",0
+P444545,familia_P444545,Melt Cosmetics,Makeup,Face,Highlighter,g,8.0,4.875,39.0,"[""good for: dullness/uneven texture"", ""light coverage"", ""long-wearing"", ""radiant finish"", ""vegan"", ""without parabens""]",1
+P444547,familia_P444547,Melt Cosmetics,Makeup,Cheek,Blush,g,4.514,4.873726185201595,22.0,"[""customizable"", ""medium coverage"", ""pressed powder formula"", ""shimmer finish"", ""vegan"", ""without parabens""]",0
+P444605,familia_P444605,HUDA BEAUTY,Makeup,Face,Contour,g,12.0,2.5,30.0,"[""cream formula"", ""long-wearing"", ""matte finish"", ""vegan""]",0
+P444919,familia_P444919,ILIA,Makeup,Face,Highlighter,mL,15.0,2.8,42.0,"[""clean at sephora"", ""fragrance free"", ""gluten free"", ""hydrating"", ""radiant finish"", ""vegan""]",0
+P444920,familia_P444920,NUDESTIX,Makeup,Lip,Lipstick,mL,10.0,2.8,28.0,"[""clean at sephora""]",0
+P444964,familia_P444964,La Mer,Skincare,Lip Balms & Treatments,,mL,7.0,12.142857142857142,85.0,[],0
+P444970,familia_P444970,Murad,Skincare,Treatments,Facial Peels,mL,100.0,0.79,79.0,[],1
+P446101,familia_P446101,Peter Thomas Roth,Makeup,Eye,Eyebrow,mL,4.7,18.08510638297872,85.0,[],0
+P446422,familia_P446422,Kiehl's Since 1851,Skincare,Masks,Face Masks,mL,100.0,0.48,48.0,[],0
+P446518,familia_P446518,Bobbi Brown,Skincare,Cleansers,Face Wash & Cleansers,mL,200.0,0.265,53.0,"[""gluten free"", ""without mineral oil"", ""without parabens"", ""without phthalates"", ""without sulfates sls & sles""]",0
+P446610,familia_P446610,Charlotte Tilbury,Makeup,Lip,Lipstick,g,1.8,19.444444444444443,35.0,[],0
+P446820,familia_P442589,SEPHORA COLLECTION,Skincare,Masks,Face Masks,mL,50.0,0.16,8.0,[],0
+P447121,familia_P447121,Benefit Cosmetics,Makeup,Face,Foundation,mL,10.0,1.5,15.0,[],0
+P447143,familia_P447143,Urban Decay,Makeup,Face,Foundation,mL,30.0,1.3333333333333333,40.0,"[""liquid formula"", ""long-wearing"", ""medium coverage"", ""vegan""]",0
+P447200,familia_P447200,tarte,Skincare,Moisturizers,Moisturizers,mL,50.0,0.78,39.0,"[""clean at sephora"", ""good for: dryness"", ""vegan""]",0
+P447368,familia_P447121,Benefit Cosmetics,Makeup,Face,Foundation,mL,30.0,1.0,30.0,[],0
+P447375,familia_P447375,Benefit Cosmetics,Makeup,Face,Highlighter,g,8.0,4.375,35.0,"[""pressed powder formula"", ""shimmer finish""]",1
+P447553,familia_P447553,Urban Decay,Makeup,Face,Concealer,g,10.2,2.9411764705882355,30.0,"[""full coverage"", ""liquid formula"", ""long-wearing"", ""vegan""]",0
+P447598,familia_P447598,The Ordinary,Makeup,Face,Face Primer,mL,30.0,0.3333333333333333,10.0,"[""good for: dark spots"", ""good for: dryness"", ""good for: dullness/uneven texture"", ""vegan"", ""without parabens"", ""without sulfates sls & sles""]",0
+P447781,familia_P447781,Dr. Barbara Sturm,Skincare,Moisturizers,Moisturizers,mL,50.0,4.5,225.0,"[""best for oily, combo, normal skin"", ""cruelty-free"", ""fragrance free"", ""good for: loss of firmness""]",0
+P447785,familia_P447785,Dr. Barbara Sturm,Skincare,Eye Care,Eye Creams & Treatments,mL,15.0,9.666666666666666,145.0,"[""cruelty-free"", ""fragrance free"", ""good for: dark circles""]",0
+P447790,familia_P447790,Dr. Barbara Sturm,Skincare,Treatments,Face Serums,mL,30.0,5.0,150.0,"[""cruelty-free"", ""fragrance free"", ""good for: anti-aging"", ""good for: dark circles"", ""hyaluronic acid""]",0
+P448162,familia_P448162,Benefit Cosmetics,Makeup,Face,Concealer,mL,5.0,5.4,27.0,"[""full coverage"", ""good for: dark circles"", ""liquid formula"", ""long-wearing"", ""natural finish"", ""waterproof""]",0
+P448202,familia_P448202,Shiseido,Skincare,Moisturizers,Moisturizers,mL,50.0,1.5,75.0,"[""best for dry skin"", ""good for: anti-aging"", ""good for: dryness"", ""without parabens"", ""without phthalates"", ""without sulfates sls & sles""]",1
+P448207,familia_P448207,OLEHENRIKSEN,Skincare,Masks,Face Masks,mL,50.0,1.04,52.0,"[""clean at sephora"", ""cruelty-free"", ""good for: anti-aging""]",0
+P448553,familia_P448553,Dr. Barbara Sturm,Skincare,Moisturizers,Moisturizers,mL,50.0,4.8,240.0,"[""clean at sephora"", ""cruelty-free"", ""gluten free"", ""good for: dark circles""]",0
+P448934,familia_P448934,IT Cosmetics,Skincare,Cleansers,Toners,mL,200.0,0.17,34.0,"[""best for oily, combo, normal skin"", ""good for: acne/blemishes"", ""good for: pores""]",0
+P448937,familia_P448937,Sunday Riley,Skincare,Moisturizers,Moisturizers,mL,50.0,1.3,65.0,"[""cruelty-free"", ""good for: dark circles"", ""good for: dryness"", ""good for: loss of firmness"", ""hyaluronic acid""]",0
+P449342,familia_P449342,Tower 28 Beauty,Makeup,Cheek,Blush,g,4.5,4.444444444444445,20.0,"[""allure 2021: clean beauty winner"", ""clean at sephora"", ""fragrance free"", ""radiant finish"", ""vegan"", ""without silicones""]",1
+P451642,familia_P451642,Artist Couture,Makeup,Lip,Lip Gloss,mL,6.4,2.8125,18.0,"[""cream formula"", ""high shine finish"", ""long-wearing"", ""plumping"", ""vegan""]",0
+P451745,familia_P451745,SOBEL SKIN Rx,Skincare,Treatments,Facial Peels,mL,50.0,0.92,46.0,"[""aha/glycolic acid"", ""clean at sephora"", ""cruelty-free"", ""good for: dullness/uneven texture"", ""good for: pores""]",0
+P452738,familia_P452738,Gucci,Makeup,Lip,Lip Balm & Treatment,g,3.5,12.857142857142858,45.0,"[""hydrating"", ""natural finish"", ""vegan"", ""without parabens"", ""without silicones"", ""without sulfates sls & sles""]",0
+P453225,familia_P453225,Tatcha,Skincare,Lip Balms & Treatments,,g,9.0,3.2222222222222223,29.0,"[""clean at sephora"", ""community favorite"", ""good for: dryness"", ""hydrating"", ""plumping""]",0
+P453269,familia_P453269,Benefit Cosmetics,Makeup,Face,Face Primer,mL,22.0,1.5454545454545454,34.0,"[""best for dry, combo, normal skin"", ""good for: pores"", ""hyaluronic acid"", ""hydrating"", ""long-wearing"", ""natural finish""]",0
+P454100,familia_P454100,Herbivore,Skincare,Treatments,Facial Peels,mL,50.0,1.16,58.0,"[""aha/glycolic acid"", ""clean + planet positive"", ""cruelty-free"", ""good for: dark circles"", ""good for: dullness/uneven texture"", ""vegan""]",0
+P454321,familia_P454321,SEPHORA COLLECTION,Makeup,Eye,Eyebrow,mL,5.0,2.4,12.0,"[""clean at sephora"", ""long-wearing"", ""natural finish"", ""volumizing""]",0
+P454348,familia_P454348,Dior,Makeup,Face,Concealer,mL,11.0,3.636363636363636,40.0,"[""full coverage"", ""hydrating"", ""long-wearing"", ""natural finish""]",0
+P454378,familia_P454378,fresh,Skincare,Moisturizers,Moisturizers,mL,50.0,1.08,54.0,"[""best for dry, combo, normal skin"", ""clean at sephora"", ""good for: anti-aging"", ""good for: dullness/uneven texture"", ""hyaluronic acid"", ""without parabens""]",0
+P454383,familia_P454383,Supergoop!,Skincare,Sunscreen,Face Sunscreen,mL,162.0,0.2098765432098765,34.0,"[""clean at sephora"", ""cruelty-free"", ""hydrating"", ""spf"", ""vegan""]",0
+P454770,familia_P454770,lilah b.,Makeup,Face,Face Primer,mL,30.0,2.2666666666666666,68.0,"[""clean at sephora"", ""good for: dullness/uneven texture"", ""hydrating"", ""vegan"", ""without silicones""]",0
+P454837,familia_P454837,IT Cosmetics,Skincare,Moisturizers,Moisturizers,mL,60.0,0.9666666666666668,58.0,"[""best for dry, combo, normal skin"", ""good for: anti-aging"", ""good for: dullness/uneven texture"", ""good for: loss of firmness"", ""hyaluronic acid""]",0
+P454939,familia_P454939,Estée Lauder,Skincare,Treatments,Face Serums,mL,30.0,2.8666666666666667,86.0,"[""best for dry, combo, normal skin"", ""good for: dark spots"", ""good for: dryness"", ""good for: dullness/uneven texture"", ""oil free"", ""vitamin c""]",0
+P454942,familia_P454942,Laura Mercier,Makeup,Face,Face Primer,mL,50.0,0.94,47.0,"[""best for dry, combo, normal skin"", ""cream formula"", ""hydrating"", ""long-wearing"", ""natural finish"", ""without sulfates sls & sles""]",0
+P455195,familia_P455195,Bobbi Brown,Makeup,Face,Foundation,mL,40.0,1.0,40.0,[],0
+P455237,familia_P455237,alpyn beauty,Skincare,Moisturizers,Moisturizers,mL,50.0,1.2,60.0,"[""best for dry skin"", ""clean + planet positive"", ""cruelty-free"", ""good for: anti-aging"", ""good for: loss of firmness"", ""hyaluronic acid""]",1
+P455322,familia_P446610,Charlotte Tilbury,Makeup,Lip,Lipstick,g,1.8,19.444444444444443,35.0,[],0
+P455323,familia_P433864,Charlotte Tilbury,Makeup,Lip,Lip Gloss,mL,3.5,7.142857142857143,25.0,[],0
+P455324,familia_P455324,bareMinerals,Makeup,Lip,Lipstick,g,3.6,6.111111111111111,22.0,"[""clean at sephora"", ""hydrating"", ""satin finish"", ""vegan"", ""without parabens"", ""without silicones"", ""without sulfates sls & sles""]",0
+P455325,familia_P455325,beautyblender,Makeup,Face,Concealer,mL,8.0,3.25,26.0,"[""full coverage"", ""hydrating"", ""liquid formula"", ""long-wearing"", ""natural finish"", ""vegan""]",0
+P455338,familia_P455338,The Ordinary,Skincare,Treatments,Face Serums,g,20.0,0.32,6.4,"[""good for: anti-aging"", ""good for: dullness/uneven texture"", ""loose powder formula"", ""vegan"", ""without parabens"", ""without sulfates sls & sles""]",0
+P455365,familia_P455365,The INKEY List,Skincare,Moisturizers,Moisturizers,mL,50.0,0.1598,7.99,"[""best for normal skin"", ""clean at sephora"", ""cruelty-free"", ""good for: dryness"", ""niacinamide"", ""vitamin c""]",0
+P455900,familia_P455900,The Ordinary,Skincare,Treatments,Face Serums,mL,30.0,0.1666666666666666,5.0,[],0
+P455909,familia_P455909,Mario Badescu,Skincare,Moisturizers,Mists & Essences,mL,118.0,0.059322033898305,7.0,"[""oil free"", ""vegan"", ""without parabens"", ""without phthalates"", ""without sulfates sls & sles""]",0
+P456106,familia_P456106,PAT McGRATH LABS,Makeup,Face,Concealer,mL,4.7,7.234042553191489,34.0,"[""black owned at sephora"", ""community favorite"", ""full coverage"", ""natural finish""]",0
+P456158,familia_P456158,Armani Beauty,Makeup,Face,Concealer,mL,12.0,3.25,39.0,"[""allure 2020 best of beauty award winner"", ""best for dry, combo, normal skin"", ""hydrating"", ""medium coverage"", ""radiant finish""]",0
+P456192,familia_P456192,Prima,Skincare,Moisturizers,Face Oils,mL,30.0,2.2666666666666666,68.0,"[""cbd"", ""clean + planet positive"", ""cruelty-free"", ""good for: dryness"", ""good for: dullness/uneven texture"", ""good for: pores""]",0
+P456206,familia_P456206,St. Tropez,Skincare,Self Tanners,For Body,mL,200.0,0.225,45.0,"[""cruelty-free"", ""hyaluronic acid"", ""radiant finish"", ""vegan"", ""vitamin c""]",0
+P456213,familia_P456213,goop,Skincare,Cleansers,Exfoliators,mL,50.0,2.5,125.0,"[""aha/glycolic acid"", ""best for dry, combo, normal skin"", ""clean at sephora"", ""fresh scent"", ""good for: dullness/uneven texture"", ""vitamin c""]",0
+P456398,familia_P456398,Shiseido,Skincare,Sunscreen,Face Sunscreen,mL,150.0,0.3333333333333333,50.0,"[""spf"", ""without oxybenzone"", ""without phthalates""]",0
+P456569,familia_P456569,Dermalogica,Skincare,Cleansers,Face Wash & Cleansers,mL,150.0,0.28,42.0,[],1
+P456586,familia_P456586,tarte,Makeup,Lip,Lip Balm & Treatment,g,10.0,1.6,16.0,"[""clean at sephora"", ""vegan""]",0
+P456601,familia_P456601,tarte,Makeup,Cheek,Bronzer,g,16.0,1.8125,29.0,"[""cream formula"", ""gluten free"", ""natural finish"", ""vegan"", ""waterproof""]",0
+P456957,familia_P456957,SEPHORA COLLECTION,Skincare,Treatments,Face Serums,mL,30.0,0.6666666666666666,20.0,"[""clean + planet positive"", ""vegan""]",0
+P456967,familia_P456967,Artist Couture,Makeup,Lip,Lipstick,g,4.5,4.0,18.0,"[""cream formula"", ""long-wearing"", ""satin finish"", ""vegan"", ""without parabens""]",0
+P457250,familia_P457250,Yves Saint Laurent,Makeup,Lip,Liquid Lipstick,mL,6.0,7.5,45.0,"[""allure 2020 best of beauty award winner"", ""long-wearing"", ""matte finish"", ""without parabens"", ""without phthalates"", ""without sulfates sls & sles""]",0
+P457432,familia_P457432,SEPHORA COLLECTION,Makeup,Face,Tinted Moisturizer,mL,28.0,0.5714285714285714,16.0,[],0
+P457695,familia_P457695,Kate Somerville,Skincare,Moisturizers,Moisturizers,mL,50.0,1.52,76.0,"[""cruelty-free"", ""fragrance free"", ""good for: dark circles"", ""good for: dryness"", ""good for: redness""]",0
+P457697,familia_P457697,Kate Somerville,Skincare,Treatments,Face Serums,mL,30.0,3.2666666666666666,98.0,[],1
+P457812,familia_P457812,Lancôme,Makeup,Lip,Lip Gloss,mL,15.0,1.6,24.0,"[""high shine finish"", ""hydrating"", ""long-wearing"", ""plumping"", ""without parabens""]",1
+P458271,familia_P416222,TOM FORD,Makeup,Lip,Lipstick,mL,2.96,19.93243243243243,59.0,"[""full coverage"", ""long-wearing"", ""matte finish"", ""vitamin c"", ""without parabens"", ""without sulfates sls & sles""]",1
+P458576,familia_P458576,Peter Thomas Roth,Skincare,Moisturizers,Moisturizers,mL,50.0,1.1,55.0,"[""good for: anti-aging"", ""good for: dryness"", ""good for: dullness/uneven texture"", ""hyaluronic acid"", ""without oxybenzone""]",0
+P459128,familia_P459128,Dr. Lara Devgan Scientific Beauty,Skincare,Treatments,Face Serums,mL,30.0,4.833333333333333,145.0,"[""cruelty-free"", ""good for: anti-aging"", ""good for: dark spots"", ""vegan"", ""vitamin c"", ""without sulfates sls & sles""]",1
+P459130,familia_P459130,Dr. Lara Devgan Scientific Beauty,Skincare,Treatments,Face Serums,mL,30.0,8.166666666666666,245.0,"[""cruelty-free"", ""good for: anti-aging"", ""good for: dark circles"", ""good for: dryness"", ""good for: loss of firmness"", ""hyaluronic acid""]",1
+P460561,familia_P460561,Velour Lashes,Makeup,Eye,Eyebrow,g,23.0,1.0869565217391304,25.0,"[""cruelty-free"", ""gluten free"", ""long-wearing"", ""natural finish"", ""vegan"", ""volumizing""]",1
+P460716,familia_P460716,SEPHORA COLLECTION,Makeup,Lip,Lipstick,g,1.8,8.333333333333334,15.0,[],0
+P460731,familia_P460731,MAKE UP FOR EVER,Makeup,Eye,Eyeshadow,g,1.4,19.28571428571429,27.0,"[""long-wearing"", ""waterproof""]",0
+P460745,familia_P460745,PAT McGRATH LABS,Makeup,Eye,Mascara,mL,13.0,2.4615384615384617,32.0,"[""black owned at sephora"", ""community favorite"", ""lengthening"", ""volumizing""]",0
+P461167,familia_P461167,Hourglass,Makeup,Face,Setting Spray & Powder,g,9.5,5.894736842105263,56.0,[],0
+P461217,familia_P461217,Iconic London,Makeup,Face,Highlighter,mL,13.5,2.962962962962963,40.0,"[""alcohol free"", ""high shine finish"", ""liquid formula"", ""oil free"", ""vegan""]",0
+P461451,familia_P461451,GUERLAIN,Skincare,Cleansers,Toners,mL,150.0,0.5666666666666667,85.0,"[""clean at sephora"", ""good for: anti-aging"", ""good for: dark circles"", ""good for: dullness/uneven texture"", ""plumping"", ""radiant finish""]",0
+P461514,familia_P461514,SEPHORA COLLECTION,Makeup,Lip,Liquid Lipstick,g,4.0,3.75,15.0,"[""clean at sephora"", ""vegan""]",0
+P461515,familia_P461515,SEPHORA COLLECTION,Makeup,Lip,Lip Gloss,g,10.7,1.121495327102804,12.0,"[""clean at sephora"", ""vegan""]",0
+P461600,familia_P461600,IT Cosmetics,Makeup,Face,Foundation,mL,30.0,1.4666666666666666,44.0,"[""good for: dullness/uneven texture"", ""hyaluronic acid"", ""hydrating"", ""liquid formula"", ""medium coverage"", ""natural finish""]",0
+P461923,familia_P461923,ONE/SIZE by Patrick Starrr,Makeup,Eye,Eyeliner,g,1.2,15.833333333333334,19.0,"[""long-wearing"", ""matte finish"", ""vegan"", ""waterproof"", ""without parabens""]",0
+P461956,familia_P461956,PAT McGRATH LABS,Makeup,Lip,Lip Gloss,g,2.5,15.2,38.0,"[""black owned at sephora"", ""high shine finish"", ""hydrating""]",0
+P462841,familia_P462841,Charlotte Tilbury,Makeup,Eye,Mascara,mL,10.0,2.9,29.0,"[""lengthening"", ""volumizing"", ""without parabens""]",0
+P462872,familia_P462872,Kosas,Makeup,Eye,Mascara,g,9.5,2.736842105263158,26.0,"[""clean + planet positive"", ""curling"", ""good for: hair thinning"", ""lengthening"", ""long-wearing"", ""volumizing""]",0
+P463062,familia_P463062,HUDA BEAUTY,Makeup,Eye,Eye Palettes,g,5.8,5.517241379310345,32.0,"[""matte finish"", ""metallic finish"", ""shimmer finish""]",0
+P463613,familia_P463613,CLINIQUE,Skincare,Moisturizers,Moisturizers,mL,50.0,0.88,44.0,[],0
+P463665,familia_P463665,Wishful,Skincare,Moisturizers,Face Oils,mL,30.0,2.1,63.0,"[""clean at sephora"", ""cruelty-free"", ""good for: dark circles"", ""good for: dryness"", ""good for: dullness/uneven texture"", ""vegan""]",0
+P464244,familia_P464244,Dr. Zenovia Skincare,Skincare,Cleansers,Toners,mL,120.0,0.3166666666666666,38.0,"[""best for oily, combo, normal skin"", ""cruelty-free"", ""good for: dark spots"", ""good for: dullness/uneven texture"", ""good for: pores"", ""vitamin c""]",1
+P466117,familia_P466117,Drunk Elephant,Skincare,Moisturizers,Mists & Essences,mL,100.0,0.42,42.0,"[""clean at sephora"", ""good for: dryness""]",0
+P466153,familia_P466153,Summer Fridays,Skincare,Moisturizers,Moisturizers,mL,50.0,0.9,45.0,"[""best for dry, combo, normal skin"", ""clean at sephora"", ""good for: dryness"", ""good for: dullness/uneven texture"", ""hyaluronic acid"", ""vegan""]",0
+P466154,familia_P466154,Supergoop!,Skincare,Sunscreen,Face Sunscreen,mL,30.0,1.5333333333333334,46.0,"[""clean at sephora"", ""spf""]",0
+P466155,familia_P466155,Tatcha,Skincare,Treatments,Face Serums,g,30.0,2.966666666666667,89.0,"[""clean at sephora"", ""good for: anti-aging"", ""good for: dullness/uneven texture"", ""good for: loss of firmness"", ""hyaluronic acid"", ""lactic acid""]",1
+P466163,familia_P466163,Wishful,Skincare,Treatments,Face Serums,mL,30.0,1.5666666666666669,47.0,"[""clean at sephora"", ""cruelty-free"", ""good for: dryness"", ""good for: loss of firmness"", ""hydrating"", ""plumping""]",1
+P466656,familia_P466656,Benefit Cosmetics,Makeup,Face,Setting Spray & Powder,mL,120.0,0.275,33.0,"[""alcohol free"", ""best for dry, combo, normal skin"", ""best for oily, combo, normal skin"", ""good for: pores"", ""long-wearing"", ""waterproof""]",1
+P466673,familia_P466673,Murad,Skincare,Treatments,Face Serums,mL,30.0,2.7666666666666666,83.0,"[""aha/glycolic acid"", ""best for oily, combo, normal skin"", ""cruelty-free"", ""good for: dark spots""]",0
+P467140,familia_P467140,SEPHORA COLLECTION,Makeup,Face,Foundation,mL,25.0,0.8,20.0,"[""fragrance free"", ""hyaluronic acid"", ""hydrating"", ""long-wearing"", ""medium coverage"", ""natural finish""]",0
+P467449,familia_P467449,Rare Beauty by Selena Gomez,Makeup,Lip,Lip Gloss,mL,3.8,5.2631578947368425,20.0,"[""best for dry, combo, normal skin"", ""cream formula"", ""light coverage"", ""satin finish"", ""vegan"", ""without parabens""]",1
+P467450,familia_P467450,Rare Beauty by Selena Gomez,Makeup,Eye,Eyeshadow,mL,3.0,6.666666666666667,20.0,"[""liquid formula"", ""medium coverage"", ""satin finish"", ""vegan"", ""waterproof"", ""without parabens""]",1
+P467796,familia_P467796,Yves Saint Laurent,Makeup,Lip,Lipstick,g,3.8,10.0,38.0,"[""hydrating"", ""satin finish""]",1
+P468163,familia_P468163,Kaja,Makeup,Lip,Lip Gloss,mL,4.2,4.523809523809524,19.0,"[""cruelty-free"", ""high shine finish"", ""hydrating"", ""vegan""]",1
+P468182,familia_P468182,MAKE UP FOR EVER,Makeup,Face,Face Primer,mL,30.0,1.3,39.0,"[""best for oily, combo, normal skin"", ""good for: pores"", ""long-wearing""]",0
+P468183,familia_P468183,MAKE UP FOR EVER,Makeup,Face,Face Primer,mL,30.0,1.3,39.0,"[""best for oily skin"", ""best for oily, combo, normal skin"", ""long-wearing""]",0
+P468184,familia_P468184,MAKE UP FOR EVER,Makeup,Face,Face Primer,mL,30.0,1.3,39.0,"[""best for dry, combo, normal skin"", ""good for: dryness"", ""hydrating""]",0
+P468342,familia_P468342,Anastasia Beverly Hills,Makeup,Lip,Lip Gloss,mL,4.8,4.166666666666667,20.0,"[""high shine finish"", ""liquid formula"", ""vegan""]",0
+P468382,familia_P468382,LYS Beauty,Makeup,Face,Setting Spray & Powder,g,6.5,2.923076923076923,19.0,"[""best for oily, combo, normal skin"", ""clean at sephora"", ""matte finish"", ""niacinamide"", ""pressed powder formula"", ""vegan""]",0
+P468430,familia_P468430,Westman Atelier,Makeup,Face,Highlighter,g,5.0,9.6,48.0,"[""clean at sephora"", ""high shine finish"", ""hydrating"", ""plumping"", ""radiant finish""]",0
+P468434,familia_P468434,Westman Atelier,Makeup,Cheek,Bronzer,g,8.0,9.375,75.0,"[""clean at sephora"", ""hydrating"", ""matte finish"", ""pressed powder formula"", ""vegan""]",0
+P468684,familia_P468684,KORA Organics,Skincare,Cleansers,Face Wash & Cleansers,mL,150.0,0.2933333333333333,44.0,"[""clean + planet positive"", ""cruelty-free"", ""good for: dryness"", ""hydrating"", ""plumping"", ""vegan""]",0
+P468694,familia_P468694,MERIT,Makeup,Face,Foundation,g,6.5,5.846153846153846,38.0,"[""clean at sephora"", ""cruelty-free"", ""fragrance free"", ""gluten free"", ""natural finish"", ""vegan""]",0
+P468700,familia_P468700,NARS,Makeup,Cheek,Blush,g,6.0,5.0,30.0,"[""cream formula"", ""shimmer finish"", ""without parabens""]",0
+P468709,familia_P468709,The Ordinary,Skincare,Treatments,Face Serums,g,20.0,0.32,6.4,"[""best for oily, combo, normal skin"", ""loose powder formula"", ""niacinamide"", ""vegan"", ""without silicones""]",0
+P468863,familia_P468863,MILK MAKEUP,Makeup,Lip,Lip Plumper,mL,9.0,2.7777777777777777,25.0,"[""clean at sephora"", ""high shine finish"", ""plumping"", ""vegan""]",0
+P469112,familia_P469112,Kate Somerville,Skincare,Moisturizers,Moisturizers,mL,30.0,4.666666666666667,140.0,"[""good for: anti-aging"", ""good for: dryness"", ""good for: loss of firmness"", ""hyaluronic acid""]",1
+P469118,familia_P469118,Dermalogica,Skincare,Masks,Face Masks,mL,50.0,1.38,69.0,"[""cruelty-free"", ""good for: dryness"", ""vegan"", ""vitamin c"", ""without parabens"", ""without sulfates sls & sles""]",1
+P469213,familia_P469213,OLEHENRIKSEN,Skincare,Eye Care,Eye Creams & Treatments,mL,15.0,3.466666666666667,52.0,"[""clean at sephora"", ""good for: anti-aging"", ""good for: dark circles"", ""good for: dullness/uneven texture"", ""good for: loss of firmness"", ""vegan""]",0
+P469439,familia_P469439,Biossance,Skincare,Lip Balms & Treatments,,mL,15.0,1.0666666666666669,16.0,"[""allure 2021: clean beauty winner"", ""clean + planet positive"", ""fragrance free"", ""good for: dryness"", ""hyaluronic acid"", ""plumping""]",0
+P469456,familia_P469456,Danessa Myricks Beauty,Makeup,Face,Setting Spray & Powder,g,11.0,2.1818181818181817,24.0,"[""black owned at sephora"", ""cruelty-free"", ""long-wearing"", ""loose powder formula"", ""matte finish"", ""vegan""]",0
+P469482,familia_P469482,Isle of Paradise,Skincare,Self Tanners,For Body,mL,200.0,0.14,28.0,"[""clean at sephora"", ""cruelty-free"", ""good for: dryness"", ""good for: dullness/uneven texture"", ""hydrating"", ""vegan""]",0
+P469514,familia_P469514,Paula's Choice,Skincare,Cleansers,Exfoliators,mL,118.0,0.288135593220339,34.0,"[""good for: acne/blemishes"", ""good for: dullness/uneven texture"", ""good for: pores"", ""good for: redness"", ""oil free"", ""salicylic acid""]",1
+P469519,familia_P469519,Paula's Choice,Skincare,Cleansers,Toners,mL,118.0,0.2203389830508474,26.0,"[""best for dry, combo, normal skin"", ""fragrance free"", ""good for: anti-aging"", ""good for: dryness"", ""hyaluronic acid""]",1
+P469522,familia_P469522,Paula's Choice,Skincare,Sunscreen,Face Sunscreen,mL,60.0,0.6166666666666667,37.0,"[""best for oily, combo, normal skin"", ""good for: anti-aging"", ""matte finish"", ""oil free"", ""spf""]",0
+P469873,familia_P469873,Westman Atelier,Makeup,Lip,Lip Balm & Treatment,mL,6.5,5.846153846153846,38.0,"[""clean at sephora"", ""gluten free"", ""high shine finish"", ""hydrating"", ""liquid formula""]",0
+P469876,familia_P469876,Gucci,Makeup,Eye,Eyeliner,g,0.3,123.33333333333334,37.0,[],0
+P470024,familia_P470024,Drunk Elephant,Skincare,Treatments,Face Serums,mL,30.0,2.7333333333333334,82.0,"[""allure 2021 best of beauty award winner"", ""clean at sephora"", ""good for: anti-aging"", ""good for: dullness/uneven texture"", ""good for: loss of firmness"", ""lactic acid""]",0
+P470049,familia_P470049,REN Clean Skincare,Skincare,Cleansers,Face Wash & Cleansers,mL,150.0,0.2533333333333333,38.0,"[""clean at sephora"", ""cruelty-free"", ""fragrance free"", ""gluten free"", ""good for: acne/blemishes""]",1
+P470058,familia_P470058,Supergoop!,Skincare,Sunscreen,Body Sunscreen,mL,100.0,0.42,42.0,"[""clean at sephora"", ""cruelty-free"", ""hydrating"", ""shimmer finish"", ""spf"", ""vegan""]",0
+P470240,familia_P470240,OLEHENRIKSEN,Skincare,Treatments,Face Serums,mL,30.0,1.8666666666666667,56.0,"[""collagen"", ""good for: dryness"", ""good for: dullness/uneven texture"", ""vegan"", ""vitamin c"", ""without parabens""]",0
+P470509,familia_P470509,Augustinus Bader,Skincare,Moisturizers,Moisturizers,mL,50.0,5.8,290.0,"[""good for: anti-aging"", ""good for: dark spots"", ""good for: dryness"", ""good for: dullness/uneven texture"", ""good for: loss of firmness"", ""vegan""]",0
+P470535,familia_P470535,Kate Somerville,Skincare,Treatments,Facial Peels,mL,30.0,3.2666666666666666,98.0,"[""aha/glycolic acid"", ""good for: anti-aging"", ""good for: dullness/uneven texture"", ""good for: pores"", ""niacinamide"", ""retinol""]",1
+P470536,familia_P470536,Lancôme,Skincare,Moisturizers,Mists & Essences,mL,150.0,0.6333333333333333,95.0,"[""aha/glycolic acid"", ""best for normal skin"", ""good for: dullness/uneven texture"", ""good for: pores"", ""salicylic acid"", ""vitamin c""]",1
+P471003,familia_P471003,Biossance,Skincare,Cleansers,Toners,mL,120.0,0.25,30.0,"[""aha/glycolic acid"", ""alcohol free"", ""clean + planet positive"", ""good for: pores"", ""hyaluronic acid"", ""vegan""]",0
+P471025,familia_P471025,Farmacy,Skincare,Treatments,Face Serums,mL,30.0,1.6,48.0,"[""best for dry, combo, normal skin"", ""clean + planet positive"", ""good for: anti-aging"", ""good for: dryness"", ""hyaluronic acid"", ""hydrating""]",0
+P471029,familia_P471029,goop,Skincare,Moisturizers,Moisturizers,mL,50.0,1.16,58.0,"[""best for dry, combo, normal skin"", ""clean at sephora"", ""good for: dryness"", ""radiant finish"", ""vitamin c""]",0
+P471037,familia_P471037,iNNBEAUTY PROJECT,Skincare,Treatments,Face Serums,mL,50.0,0.6,30.0,"[""clean at sephora"", ""good for: dullness/uneven texture"", ""good for: pores"", ""hyaluronic acid"", ""hydrating"", ""vegan""]",1
+P471046,familia_P471046,KORA Organics,Skincare,Moisturizers,Moisturizers,mL,50.0,1.24,62.0,"[""allure 2021 best of beauty award winner"", ""clean at sephora"", ""cream formula"", ""good for: anti-aging"", ""hydrating"", ""radiant finish""]",0
+P471064,familia_P471064,Peter Thomas Roth,Skincare,Sunscreen,Face Sunscreen,mL,50.0,0.76,38.0,"[""best for oily, combo, normal skin"", ""good for: acne/blemishes"", ""good for: pores"", ""hyaluronic acid"", ""spf"", ""without sulfates sls & sles""]",0
+P471079,familia_P471079,SEPHORA COLLECTION,Makeup,Lip,Lip Gloss,mL,9.0,1.1111111111111112,10.0,"[""high shine finish"", ""light coverage"", ""shimmer finish"", ""vegan""]",0
+P471226,familia_P471226,Caudalie,Skincare,Moisturizers,Moisturizers,mL,50.0,1.3,65.0,"[""clean + planet positive"", ""good for: dark spots"", ""good for: dullness/uneven texture"", ""oil free"", ""vegan""]",0
+P471237,familia_P471237,fresh,Skincare,Moisturizers,Moisturizers,mL,50.0,0.92,46.0,"[""best for dry, combo, normal skin"", ""clean at sephora"", ""good for: dryness"", ""good for: dullness/uneven texture"", ""hyaluronic acid"", ""without parabens""]",1
+P471239,familia_P471239,Gucci,Makeup,Lip,Lipstick,g,1.8,25.0,45.0,"[""good for: dryness"", ""high shine finish"", ""hyaluronic acid"", ""hydrating"", ""long-wearing"", ""vegan""]",0
+P471541,familia_P471541,Caudalie,Skincare,Moisturizers,Moisturizers,mL,50.0,0.9,45.0,"[""best for oily, combo, normal skin"", ""clean + planet positive"", ""hydrating"", ""vegan"", ""without mineral oil"", ""without silicones""]",0
+P471567,familia_P471567,Origins,Skincare,Cleansers,Exfoliators,mL,70.0,0.3857142857142857,27.0,"[""best for oily, combo, normal skin"", ""clean at sephora"", ""good for: dullness/uneven texture"", ""good for: pores"", ""vegan"", ""without parabens""]",0
+P471585,familia_P471585,Velour Lashes,Makeup,Eye,Mascara,mL,9.0,2.888888888888889,26.0,"[""cruelty-free"", ""lengthening"", ""long-wearing"", ""vegan"", ""without parabens"", ""without sulfates sls & sles""]",0
+P471767,familia_P471767,Hourglass,Makeup,Lip,Lipstick,g,3.6,10.0,36.0,"[""cruelty-free"", ""full coverage"", ""matte finish"", ""vegan"", ""without parabens"", ""without phthalates""]",0
+P472023,familia_P472023,DAMDAM,Skincare,Cleansers,Face Wash & Cleansers,g,150.0,0.2533333333333333,38.0,"[""alcohol free"", ""clean at sephora"", ""cruelty-free"", ""fragrance free"", ""good for: dullness/uneven texture"", ""good for: pores""]",1
+P472179,familia_P472179,NUDESTIX,Makeup,Eye,Mascara,mL,12.0,2.333333333333333,28.0,"[""gluten free"", ""hydrating"", ""long-wearing"", ""vegan"", ""waterproof""]",0
+P472302,familia_P472302,alpyn beauty,Skincare,Treatments,Face Serums,mL,30.0,1.9333333333333331,58.0,"[""clean + planet positive"", ""cruelty-free"", ""good for: loss of firmness"", ""good for: pores"", ""hydrating"", ""niacinamide""]",1
+P472448,familia_P472448,BeautyBio,Skincare,Treatments,Facial Peels,mL,60.0,1.15,69.0,"[""clean at sephora"", ""good for: dryness"", ""good for: dullness/uneven texture"", ""hydrating"", ""vitamin c""]",1
+P472455,familia_P472455,Caudalie,Skincare,Treatments,Face Serums,mL,30.0,1.7333333333333334,52.0,"[""clean + planet positive"", ""hyaluronic acid"", ""hydrating"", ""oil free"", ""vegan"", ""without silicones""]",1
+P472468,familia_P472468,Glow Recipe,Skincare,Masks,Face Masks,mL,60.0,0.6666666666666666,40.0,"[""clean + planet positive"", ""cruelty-free"", ""good for: dryness"", ""good for: pores"", ""hyaluronic acid"", ""hydrating""]",1
+P472469,familia_P472469,iNNBEAUTY PROJECT,Skincare,Treatments,Face Serums,mL,30.0,1.1333333333333333,34.0,"[""good for: anti-aging"", ""good for: dark spots"", ""good for: dullness/uneven texture"", ""good for: loss of firmness"", ""vegan"", ""vitamin c""]",0
+P472472,familia_P472472,Kiehl's Since 1851,Skincare,Moisturizers,Mists & Essences,mL,200.0,0.3,60.0,"[""clean at sephora"", ""good for: anti-aging"", ""good for: dullness/uneven texture"", ""lactic acid"", ""without parabens"", ""without sulfates sls & sles""]",1
+P472815,familia_P472815,HUDA BEAUTY,Makeup,Face,Foundation,mL,40.0,0.925,37.0,"[""fragrance free"", ""light coverage"", ""liquid formula"", ""radiant finish"", ""vegan""]",0
+P472978,familia_P472978,ILIA,Makeup,Lip,Lip Balm & Treatment,g,4.4,6.363636363636363,28.0,"[""clean at sephora"", ""good for: dryness"", ""hydrating"", ""natural finish"", ""without silicones""]",1
+P472993,familia_P472993,ONE/SIZE by Patrick Starrr,Makeup,Eye,Eyebrow,mL,4.2,5.0,21.0,"[""long-wearing"", ""vegan"", ""waterproof"", ""without parabens""]",0
+P472994,familia_P472994,ONE/SIZE by Patrick Starrr,Makeup,Eye,Eyebrow,mL,4.2,5.0,21.0,"[""long-wearing"", ""vegan"", ""waterproof"", ""without parabens""]",0
+P472997,familia_P472997,Saie,Makeup,Cheek,Bronzer,mL,30.0,1.0666666666666669,32.0,"[""allure 2022 clean beauty winner"", ""best for dry, combo, normal skin"", ""clean + planet positive"", ""cream formula"", ""hydrating"", ""natural finish""]",1
+P473126,familia_P473126,Paula's Choice,Skincare,Treatments,Face Serums,mL,30.0,1.7333333333333334,52.0,"[""alcohol free"", ""best for dry, combo, normal skin"", ""fragrance free"", ""good for: dark spots"", ""niacinamide""]",1
+P473265,familia_P473265,Buxom,Makeup,Lip,Lip Liner,g,0.3,70.0,21.0,"[""full coverage"", ""long-wearing"", ""matte finish"", ""plumping"", ""waterproof"", ""without parabens""]",0
+P473821,familia_P473821,tarte,Makeup,Face,Foundation,mL,50.0,0.8,40.0,"[""full coverage"", ""long-wearing"", ""matte finish"", ""oil free"", ""vegan""]",0
+P474102,familia_P474102,SEPHORA COLLECTION,Makeup,Face,Face Primer,mL,30.0,0.5333333333333333,16.0,"[""fragrance free"", ""good for: dullness/uneven texture"", ""good for: pores"", ""vegan""]",1
+P474111,familia_P474111,StriVectin,Skincare,Moisturizers,Moisturizers,mL,50.0,1.38,69.0,"[""good for: anti-aging"", ""good for: dullness/uneven texture"", ""spf"", ""vitamin c"", ""without oxybenzone""]",1
+P474115,familia_P474115,StriVectin,Skincare,Treatments,Face Serums,mL,50.0,1.98,99.0,"[""good for: anti-aging"", ""good for: dark spots"", ""good for: dullness/uneven texture"", ""good for: loss of firmness"", ""without parabens""]",1
+P474326,familia_P474326,Herbivore,Skincare,Moisturizers,Moisturizers,mL,50.0,0.92,46.0,"[""best for normal skin"", ""clean + planet positive"", ""good for: dryness"", ""hydrating"", ""plumping""]",0
+P474332,familia_P474332,IT Cosmetics,Skincare,Treatments,Face Serums,mL,30.0,0.9666666666666668,29.0,"[""good for: anti-aging"", ""good for: loss of firmness"", ""hyaluronic acid"", ""plumping"", ""without parabens""]",0
+P474937,familia_P474937,Caudalie,Skincare,Cleansers,Face Wash & Cleansers,mL,150.0,0.2,30.0,"[""best for oily, combo, normal skin"", ""clean + planet positive"", ""fragrance free"", ""good for: acne/blemishes"", ""good for: pores"", ""vegan""]",0
+P474968,familia_P474968,NuFACE,Skincare,Moisturizers,Moisturizers,mL,97.0,0.4020618556701031,39.0,"[""good for: anti-aging"", ""good for: dryness"", ""hyaluronic acid"", ""hydrating"", ""oil free"", ""without parabens""]",0
+P475139,familia_P475139,NARS,Makeup,Eye,Eyeliner,mL,0.4,60.0,24.0,"[""liquid formula"", ""long-wearing"", ""matte finish"", ""vegan"", ""waterproof""]",0
+P475183,familia_P475183,TULA Skincare,Skincare,Cleansers,Exfoliators,g,82.0,0.4146341463414634,34.0,"[""clean at sephora"", ""cruelty-free"", ""good for: dullness/uneven texture"", ""without parabens"", ""without sulfates sls & sles""]",0
+P475187,familia_P475187,TULA Skincare,Skincare,Treatments,Face Serums,mL,30.0,2.8,84.0,"[""clean at sephora"", ""cruelty-free"", ""fragrance free"", ""good for: anti-aging"", ""good for: dullness/uneven texture"", ""good for: loss of firmness""]",0
+P475189,familia_P475189,TULA Skincare,Skincare,Cleansers,Toners,mL,90.0,0.5111111111111111,46.0,"[""aha/glycolic acid"", ""alcohol free"", ""clean at sephora"", ""cruelty-free"", ""good for: dullness/uneven texture"", ""hyaluronic acid""]",0
+P475629,familia_P475629,Wishful,Skincare,Moisturizers,Moisturizers,g,55.0,0.7818181818181819,43.0,"[""clean at sephora"", ""collagen"", ""cruelty-free"", ""good for: dryness"", ""good for: loss of firmness"", ""plumping""]",1
+P476005,familia_P476005,ROSE INC,Makeup,Cheek,Blush,g,4.5,7.111111111111111,32.0,"[""clean at sephora"", ""cream formula"", ""good for: dullness/uneven texture"", ""hydrating"", ""long-wearing"", ""radiant finish""]",1
+P476008,familia_P476008,ROSE INC,Makeup,Lip,Lipstick,g,3.0,8.666666666666666,26.0,"[""clean + planet positive"", ""hydrating"", ""long-wearing"", ""matte finish"", ""plumping"", ""vegan""]",0
+P476009,familia_P476009,ROSE INC,Skincare,Treatments,Face Serums,mL,30.0,2.466666666666667,74.0,"[""clean + planet positive"", ""good for: dryness"", ""good for: dullness/uneven texture"", ""hydrating"", ""vegan"", ""vitamin c""]",1
+P476012,familia_P476005,ROSE INC,Makeup,Cheek,Blush,g,4.5,4.0,18.0,"[""clean + planet positive"", ""cream formula"", ""hydrating"", ""long-wearing"", ""radiant finish"", ""vegan""]",0
+P476414,familia_P476414,Sunday Riley,Skincare,Eye Care,Eye Creams & Treatments,mL,15.0,4.333333333333333,65.0,"[""collagen"", ""good for: anti-aging"", ""good for: loss of firmness"", ""niacinamide"", ""retinol"", ""vegan""]",1
+P476428,familia_P476428,Hyper Skin,Skincare,Treatments,Face Serums,mL,30.0,1.9333333333333331,58.0,"[""clean at sephora"", ""good for: acne/blemishes"", ""good for: dark spots"", ""good for: dullness/uneven texture"", ""oil free"", ""vitamin c""]",1
+P476675,familia_P476675,FaceGym,Skincare,Treatments,Face Serums,mL,30.0,2.2666666666666666,68.0,"[""best for dry, combo, normal skin"", ""good for: dryness"", ""good for: loss of firmness"", ""hyaluronic acid"", ""niacinamide"", ""without parabens""]",1
+P476712,familia_P476712,MILK MAKEUP,Makeup,Cheek,Blush,mL,8.0,3.0,24.0,"[""clean at sephora"", ""cruelty-free"", ""hyaluronic acid"", ""liquid formula"", ""natural finish"", ""vegan""]",0
+P476713,familia_P476713,MILK MAKEUP,Makeup,Eye,Eye Primer,mL,8.5,2.9411764705882355,25.0,[],0
+P476876,familia_P476876,KORA Organics,Skincare,Eye Care,Eye Creams & Treatments,mL,15.0,3.8666666666666663,58.0,"[""best for dry, combo, normal skin"", ""good for: anti-aging"", ""good for: loss of firmness"", ""plumping"", ""refill available"", ""vitamin c""]",1
+P476884,familia_P476884,LYS Beauty,Makeup,Face,Highlighter,mL,18.0,1.0555555555555556,19.0,"[""black owned at sephora"", ""good for: dullness/uneven texture"", ""liquid formula"", ""oil free"", ""satin finish"", ""vegan""]",1
+P476894,familia_P476894,NUDESTIX,Skincare,Treatments,Facial Peels,mL,60.0,0.5833333333333334,35.0,"[""clean at sephora""]",0
+P477168,familia_P477168,HUDA BEAUTY,Makeup,Eye,Eyebrow,mL,4.5,4.222222222222222,19.0,"[""cruelty-free"", ""fragrance free"", ""long-wearing"", ""vegan""]",0
+P477830,familia_P477830,Youth To The People,Skincare,Cleansers,Face Wash & Cleansers,mL,100.0,0.39,39.0,"[""best for oily, combo, normal skin"", ""clean + planet positive"", ""good for: dryness"", ""hyaluronic acid"", ""hydrating"", ""vegan""]",0
+P477989,familia_P477989,HUDA BEAUTY,Makeup,Face,Foundation,g,10.0,3.3,33.0,"[""clean at sephora"", ""cruelty-free"", ""fragrance free"", ""natural finish"", ""pressed powder formula"", ""vegan""]",0
+P479304,familia_P479304,Biossance,Skincare,Treatments,Face Serums,mL,50.0,1.36,68.0,"[""best for dry, combo, normal skin"", ""clean + planet positive"", ""good for: loss of firmness"", ""hyaluronic acid"", ""plumping"", ""vegan""]",0
+P479318,familia_P479318,Farmacy,Skincare,Masks,Face Masks,mL,50.0,0.88,44.0,"[""clean + planet positive"", ""cruelty-free"", ""good for: dullness/uneven texture"", ""good for: pores"", ""hydrating"", ""niacinamide""]",1
+P479473,familia_P479473,Valentino,Makeup,Eye,Eyeshadow,g,3.6,14.444444444444445,52.0,"[""pressed powder formula"", ""radiant finish""]",0
+P479510,familia_P479510,Valentino,Makeup,Face,Face Primer,mL,25.0,2.32,58.0,"[""hydrating"", ""radiant finish""]",0
+P479692,familia_P479692,Dermalogica,Skincare,Eye Care,Eye Creams & Treatments,mL,15.0,3.933333333333333,59.0,"[""best for dry skin"", ""good for: anti-aging"", ""good for: dryness"", ""good for: loss of firmness"", ""lactic acid"", ""oil free""]",1
+P479712,familia_P479712,MAKE UP FOR EVER,Makeup,Face,Foundation,mL,30.0,1.5,45.0,"[""best for oily, combo, normal skin"", ""liquid formula"", ""long-wearing"", ""medium coverage"", ""natural finish"", ""waterproof""]",0
+P479835,familia_P479835,caliray,Makeup,Eye,Eyeliner,g,1.2,16.666666666666668,20.0,"[""clean + planet positive"", ""cruelty-free"", ""long-wearing"", ""waterproof"", ""without parabens"", ""without phthalates""]",0
+P479839,familia_P479839,Estée Lauder,Skincare,Moisturizers,Moisturizers,mL,50.0,1.96,98.0,"[""good for: anti-aging"", ""good for: loss of firmness"", ""hyaluronic acid"", ""hydrating""]",0
+P479983,familia_P479983,Smashbox,Makeup,Face,Face Primer,mL,30.0,1.4,42.0,"[""cruelty-free"", ""good for: pores"", ""good for: redness"", ""satin finish"", ""vegan"", ""without parabens""]",0
+P480286,familia_P480286,Charlotte Tilbury,Makeup,Face,Foundation,mL,30.0,1.6333333333333333,49.0,"[""best for dry, combo, normal skin"", ""cruelty-free"", ""hyaluronic acid"", ""long-wearing"", ""medium coverage"", ""natural finish""]",0
+P480303,familia_P480303,Fenty Beauty by Rihanna,Makeup,Lip,Lipstick,mL,3.8,5.2631578947368425,20.0,"[""hydrating"", ""long-wearing"", ""matte finish""]",0
+P480326,familia_P480326,LAWLESS,Makeup,Lip,Lip Balm & Treatment,mL,8.0,2.75,22.0,"[""clean at sephora"", ""cruelty-free"", ""hyaluronic acid"", ""hydrating"", ""plumping"", ""vegan""]",0
+P480353,familia_P480353,Shiseido,Makeup,Face,Tinted Moisturizer,mL,30.0,1.4333333333333331,43.0,"[""hyaluronic acid"", ""hydrating"", ""light coverage"", ""liquid formula"", ""natural finish"", ""spf""]",0
+P480444,familia_P480444,Farmacy,Skincare,Masks,Face Masks,g,117.0,0.5128205128205128,60.0,"[""clean + planet positive"", ""cruelty-free"", ""good for: dryness"", ""good for: dullness/uneven texture"", ""hydrating""]",0
+P480579,familia_P480579,caliray,Makeup,Face,Foundation,mL,30.0,1.3333333333333333,40.0,"[""clean + planet positive"", ""hydrating"", ""light coverage"", ""liquid formula"", ""natural finish"", ""without silicones""]",0
+P480599,familia_P480599,Dior,Makeup,Lip,Lip Plumper,mL,5.0,8.0,40.0,"[""hydrating"", ""light coverage"", ""plumping""]",0
+P480600,familia_P480600,Dior,Skincare,Lip Balms & Treatments,,mL,3.5,12.857142857142858,45.0,"[""hydrating"", ""light coverage""]",0
+P480603,familia_P480603,First Aid Beauty,Skincare,Cleansers,Face Wash & Cleansers,mL,150.0,0.1733333333333333,26.0,"[""best for dry, combo, normal skin"", ""clean at sephora"", ""cruelty-free"", ""fragrance free"", ""vegan"", ""without sulfates sls & sles""]",0
+P481106,familia_P481106,KVD Beauty,Makeup,Face,Concealer,mL,10.0,3.0,30.0,"[""full coverage"", ""hydrating"", ""long-wearing"", ""natural finish"", ""vegan""]",0
+P481114,familia_P481114,MAKEUP BY MARIO,Makeup,Lip,Lip Plumper,g,2.3,10.434782608695652,24.0,"[""cruelty-free"", ""high shine finish"", ""hydrating"", ""plumping"", ""stick formula"", ""vegan""]",0
+P481169,familia_P481169,Tatcha,Skincare,Sunscreen,Face Sunscreen,mL,50.0,1.24,62.0,"[""clean at sephora"", ""cruelty-free"", ""hyaluronic acid"", ""niacinamide"", ""radiant finish"", ""reef safe spf""]",0
+P481174,familia_P416222,TOM FORD,Makeup,Lip,Lipstick,mL,2.96,19.5945945945946,58.0,"[""cream formula"", ""matte finish""]",1
+P481363,familia_P481363,RANAVAT,Skincare,Cleansers,Exfoliators,mL,100.0,0.45,45.0,"[""clean at sephora"", ""good for: dryness"", ""good for: dullness/uneven texture"", ""good for: pores"", ""plumping"", ""vegan""]",1
+P481366,familia_P481366,CAY SKIN,Skincare,Sunscreen,Face Sunscreen,mL,45.0,0.7555555555555555,34.0,"[""clean at sephora"", ""hydrating"", ""niacinamide"", ""spf"", ""vegan"", ""without silicones""]",0
+P481732,familia_P481732,REN Clean Skincare,Skincare,Treatments,Face Serums,mL,30.0,2.3,69.0,"[""clean + planet positive"", ""good for: dark spots"", ""good for: dullness/uneven texture"", ""hyaluronic acid"", ""sustainable packaging"", ""vitamin c""]",1
+P481739,familia_P481739,Skinfix,Skincare,Moisturizers,Moisturizers,mL,50.0,0.96,48.0,"[""clean + planet positive"", ""fragrance free"", ""good for: acne/blemishes"", ""good for: dryness"", ""hydrating"", ""niacinamide""]",1
+P481746,familia_P481746,tarte,Makeup,Face,Concealer,mL,10.0,2.8,28.0,"[""clean at sephora"", ""cruelty-free"", ""hyaluronic acid"", ""long-wearing"", ""niacinamide"", ""vegan""]",0
+P481748,familia_P481748,TULA Skincare,Skincare,Moisturizers,Moisturizers,mL,50.0,1.12,56.0,"[""best for oily, combo, normal skin"", ""clean at sephora"", ""cruelty-free"", ""good for: dullness/uneven texture"", ""hydrating"", ""vitamin c""]",0
+P481833,familia_P481833,Sulwhasoo,Skincare,Moisturizers,Moisturizers,mL,60.0,4.333333333333333,260.0,"[""best for dry, combo, normal skin"", ""cream formula"", ""good for: anti-aging"", ""good for: dryness"", ""good for: loss of firmness"", ""without phthalates""]",0
+P481834,familia_P481834,Sulwhasoo,Skincare,Moisturizers,Moisturizers,mL,60.0,4.333333333333333,260.0,"[""best for dry, combo, normal skin"", ""good for: anti-aging"", ""good for: dryness"", ""good for: dullness/uneven texture"", ""good for: loss of firmness"", ""without phthalates""]",1
+P481951,familia_P481951,bareMinerals,Makeup,Eye,Mascara,mL,9.0,2.4444444444444446,22.0,"[""clean at sephora""]",0
+P482007,familia_P482007,innisfree,Skincare,Cleansers,Face Wash & Cleansers,mL,150.0,0.0866666666666666,13.0,"[""best for dry, combo, normal skin"", ""good for: dullness/uneven texture"", ""hydrating"", ""without parabens"", ""without phthalates"", ""without sulfates sls & sles""]",0
+P482052,familia_P482052,Natasha Denona,Makeup,Lip,Lip Gloss,g,5.0,5.4,27.0,"[""cruelty-free"", ""hydrating"", ""long-wearing"", ""plumping"", ""vegan"", ""without parabens""]",1
+P482068,familia_P482068,Saint Jane Beauty,Skincare,Treatments,Face Serums,mL,50.0,1.4,70.0,"[""best for dry, combo, normal skin"", ""cbd"", ""clean at sephora"", ""good for: anti-aging"", ""good for: loss of firmness"", ""retinol""]",1
+P482269,familia_P482269,Josie Maran,Skincare,Sunscreen,Face Sunscreen,mL,60.0,0.7666666666666667,46.0,"[""clean at sephora"", ""cruelty-free"", ""good for: dryness"", ""hydrating"", ""reef safe spf"", ""uv protection""]",1
+P482323,familia_P482323,Supergoop!,Skincare,Sunscreen,Face Sunscreen,mL,100.0,0.34,34.0,"[""clean at sephora"", ""reef safe spf""]",0
+P482510,familia_P482510,Augustinus Bader,Skincare,Moisturizers,Moisturizers,mL,50.0,5.8,290.0,"[""good for: dryness"", ""good for: loss of firmness"", ""hydrating"", ""refill available"", ""vegan"", ""without sulfates sls & sles""]",1
+P482522,familia_P482522,Danessa Myricks Beauty,Makeup,Eye,Eyeliner,g,0.15,146.66666666666669,22.0,"[""cruelty-free"", ""long-wearing"", ""metallic finish"", ""vegan"", ""waterproof"", ""without parabens""]",0
+P482529,familia_P482529,Estée Lauder,Skincare,Moisturizers,Moisturizers,mL,200.0,0.65,130.0,"[""good for: redness"", ""hydrating""]",0
+P482664,familia_P482664,Benefit Cosmetics,Makeup,Eye,Eyeliner,g,0.35,68.57142857142857,24.0,"[""liquid formula"", ""long-wearing"", ""satin finish"", ""waterproof""]",1
+P482684,familia_P482684,Kaja,Makeup,Eye,Eyeshadow,g,5.0,4.2,21.0,"[""cream formula"", ""cruelty-free"", ""natural finish"", ""vegan"", ""without parabens"", ""without sulfates sls & sles""]",1
+P482699,familia_P482699,LAWLESS,Makeup,Face,Concealer,mL,5.0,5.2,26.0,"[""clean at sephora"", ""full coverage"", ""liquid formula"", ""long-wearing"", ""matte finish"", ""without silicones""]",1
+P483060,familia_P483060,Clarins,Skincare,Lip Balms & Treatments,,mL,7.0,4.0,28.0,"[""good for: dryness"", ""high shine finish"", ""hydrating"", ""light coverage"", ""plumping""]",0
+P483474,familia_P483474,MAKE UP FOR EVER,Makeup,Eye,Eyeliner,mL,2.0,13.0,26.0,"[""liquid formula"", ""long-wearing"", ""waterproof""]",0
+P483674,familia_P483674,MILK MAKEUP,Makeup,Face,Face Primer,mL,40.0,0.95,38.0,"[""best for oily, combo, normal skin"", ""clean at sephora"", ""cruelty-free"", ""good for: pores"", ""long-wearing"", ""vegan""]",1
+P483696,familia_P483696,The Outset,Skincare,Cleansers,Face Wash & Cleansers,mL,150.0,0.2133333333333333,32.0,"[""clean + planet positive"", ""cruelty-free"", ""fragrance free"", ""hydrating"", ""hypoallergenic"", ""vegan""]",1
+P483698,familia_P483698,The Outset,Skincare,Moisturizers,Moisturizers,mL,50.0,0.88,44.0,"[""clean + planet positive"", ""cruelty-free"", ""fragrance free"", ""good for: dryness"", ""hypoallergenic"", ""vegan""]",1
+P484029,familia_P484029,Artist Couture,Makeup,Lip,Lip Balm & Treatment,mL,7.0,3.142857142857143,22.0,"[""cruelty-free"", ""high shine finish"", ""hydrating"", ""vegan""]",0
+P484032,familia_P484032,Benefit Cosmetics,Makeup,Eye,Mascara,g,8.5,3.294117647058824,28.0,"[""long-wearing"", ""volumizing"", ""waterproof""]",0
+P484039,familia_P484039,Danessa Myricks Beauty,Makeup,Face,Setting Spray & Powder,g,18.0,2.0,36.0,"[""cream formula"", ""good for: dullness/uneven texture"", ""good for: pores"", ""light coverage"", ""natural finish"", ""vegan""]",0
+P484078,familia_P484078,Too Faced,Makeup,Eye,Eyebrow,mL,10.64,2.349624060150376,25.0,"[""cruelty-free"", ""natural finish"", ""volumizing"", ""without parabens""]",0
+P500039,familia_P500039,Nécessaire,Skincare,Moisturizers,Decollete & Neck Creams,mL,50.0,1.2,60.0,"[""clean + planet positive"", ""collagen"", ""good for: anti-aging"", ""good for: dryness"", ""vegan""]",1
+P500096,familia_P500096,Community Sixty-Six,Skincare,Moisturizers,Moisturizers,mL,50.0,0.5,25.0,"[""best for oily skin"", ""clean at sephora"", ""cruelty-free"", ""fragrance free"", ""good for: acne/blemishes"", ""niacinamide""]",0
+P500101,familia_P500101,MILK MAKEUP,Skincare,Cleansers,Makeup Removers,mL,245.0,0.1306122448979592,32.0,"[""clean at sephora"", ""cruelty-free"", ""fragrance free"", ""hyaluronic acid"", ""oil free"", ""vegan""]",1
+P500102,familia_P500102,MILK MAKEUP,Skincare,Cleansers,Makeup Removers,mL,94.0,0.3829787234042553,36.0,"[""clean at sephora"", ""cruelty-free"", ""good for: dryness"", ""hyaluronic acid"", ""hydrating"", ""vegan""]",1
+P500112,familia_P500112,HABIT,Skincare,Sunscreen,Face Sunscreen,mL,26.6,1.1278195488721805,30.0,"[""clean at sephora"", ""cruelty-free"", ""good for: anti-aging"", ""spf"", ""vegan"", ""without oxybenzone""]",0
+P500123,familia_P500123,LYS Beauty,Makeup,Cheek,Bronzer,g,7.1,2.8169014084507045,20.0,"[""black owned at sephora"", ""clean at sephora"", ""hyaluronic acid"", ""natural finish"", ""stick formula"", ""vegan""]",1
+P500294,familia_P500294,ROSE INC,Makeup,Cheek,Bronzer,g,15.0,2.4,36.0,"[""clean + planet positive"", ""cream formula"", ""hydrating"", ""natural finish"", ""vegan""]",1
+P500314,familia_P500314,HAUS LABS BY LADY GAGA,Makeup,Face,Highlighter,g,7.0,5.714285714285714,40.0,"[""clean at sephora"", ""cruelty-free"", ""pressed powder formula"", ""radiant finish"", ""vegan""]",1
+P500399,familia_P500399,CAY SKIN,Skincare,Sunscreen,Body Sunscreen,mL,100.0,0.38,38.0,"[""clean at sephora"", ""fragrance free"", ""spf"", ""uv protection"", ""vegan"", ""without silicones""]",1
+P500425,familia_P500425,ROSE INC,Makeup,Face,Highlighter,g,5.0,6.0,30.0,"[""clean + planet positive"", ""cream formula"", ""hydrating"", ""radiant finish"", ""refill available"", ""vegan""]",1
+P500448,familia_P500448,MILK MAKEUP,Makeup,Face,Concealer,mL,8.5,3.411764705882353,29.0,"[""clean at sephora"", ""hydrating"", ""liquid formula"", ""medium coverage"", ""natural finish"", ""without silicones""]",0
+P500452,familia_P500452,MAKEUP BY MARIO,Makeup,Face,Highlighter,g,5.0,6.0,30.0,"[""cream formula"", ""cruelty-free"", ""fragrance free"", ""light coverage"", ""radiant finish"", ""vegan""]",0
+P500453,familia_P500453,SEPHORA COLLECTION,Makeup,Face,Concealer,mL,9.0,1.6666666666666667,15.0,"[""clean at sephora"", ""full coverage"", ""liquid formula"", ""natural finish"", ""vegan""]",0
+P500471,familia_P500471,Gucci,Skincare,Moisturizers,Mists & Essences,mL,80.0,0.975,78.0,"[""hyaluronic acid"", ""hydrating"", ""long-wearing"", ""radiant finish""]",1
+P500476,familia_P500476,Gucci,Makeup,Lip,Lip Balm & Treatment,g,8.0,6.25,50.0,"[""best for dry skin"", ""fragrance free"", ""vegan""]",0
+P500491,familia_P500491,GXVE BY GWEN STEFANI,Makeup,Lip,Liquid Lipstick,g,5.0,4.8,24.0,"[""clean at sephora"", ""cruelty-free"", ""full coverage"", ""high shine finish"", ""long-wearing"", ""vegan""]",0
+P500503,familia_P500503,Lancôme,Makeup,Eye,Mascara,mL,8.8,3.75,33.0,"[""long-wearing"", ""volumizing"", ""without sulfates sls & sles""]",0
+P500636,familia_P500636,Rare Beauty by Selena Gomez,Makeup,Lip,Lip Liner,g,0.4,37.5,15.0,"[""cruelty-free"", ""hydrating"", ""long-wearing"", ""matte finish"", ""vegan""]",1
+P500706,familia_P500706,Lancôme,Makeup,Face,Foundation,mL,30.0,1.9,57.0,"[""best for oily, combo, normal skin"", ""hyaluronic acid"", ""hydrating"", ""liquid formula"", ""medium coverage"", ""natural finish"", ""spf""]",1
+P500756,familia_P500756,First Aid Beauty,Skincare,Treatments,Face Serums,mL,50.0,1.0,50.0,"[""clean at sephora"", ""cruelty-free"", ""fragrance free"", ""good for: dullness/uneven texture"", ""vegan"", ""vitamin c""]",1
+P500857,familia_P500857,Murad,Skincare,Treatments,Blemish & Acne Treatments,mL,30.0,1.5,45.0,"[""best for oily, combo, normal skin"", ""cruelty-free"", ""good for: acne/blemishes"", ""salicylic acid"", ""without parabens"", ""without sulfates sls & sles""]",1
+P500982,familia_P500982,LANEIGE,Skincare,Cleansers,Face Wash & Cleansers,g,150.0,0.1666666666666666,25.0,"[""best for dry, combo, normal skin"", ""best for oily, combo, normal skin"", ""good for: dryness"", ""hyaluronic acid""]",0
+P500988,familia_P500988,Herbivore,Skincare,Eye Care,Eye Creams & Treatments,mL,15.0,3.2,48.0,"[""clean + planet positive"", ""cruelty-free"", ""good for: anti-aging"", ""good for: dryness"", ""good for: loss of firmness"", ""vegan""]",0
+P500997,familia_P500997,Dior,Makeup,Lip,Lipstick,g,3.5,12.857142857142858,45.0,"[""clean at sephora"", ""full coverage"", ""hydrating"", ""long-wearing"", ""matte finish"", ""stick formula""]",0
+P501029,familia_P501029,Kiehl's Since 1851,Skincare,Treatments,Face Serums,mL,30.0,2.833333333333333,85.0,"[""clean at sephora"", ""fragrance free"", ""good for: anti-aging"", ""without mineral oil"", ""without parabens"", ""without silicones""]",1
+P501031,familia_P501031,Dr. Jart+,Skincare,Treatments,Facial Peels,mL,150.0,0.2666666666666666,40.0,"[""aha/glycolic acid"", ""good for: dullness/uneven texture"", ""good for: pores"", ""hyaluronic acid""]",1
+P501036,familia_P501036,Too Faced,Makeup,Lip,Lipstick,g,3.3,8.484848484848484,28.0,"[""cruelty-free"", ""full coverage"", ""satin finish"", ""without parabens""]",0
+P501178,familia_P501178,WASO,Skincare,Treatments,Face Serums,mL,28.0,1.6071428571428572,45.0,"[""clean at sephora"", ""cruelty-free"", ""fragrance free"", ""good for: dryness"", ""good for: dullness/uneven texture""]",0
+P501181,familia_P501181,Urban Decay,Makeup,Lip,Lipstick,mL,6.0,4.5,27.0,"[""cruelty-free"", ""high shine finish"", ""liquid formula"", ""long-wearing"", ""vegan""]",0
+P501189,familia_P501189,WASO,Skincare,Treatments,Blemish & Acne Treatments,mL,20.0,1.25,25.0,"[""clean at sephora"", ""cruelty-free"", ""fragrance free"", ""good for: dryness"", ""good for: dullness/uneven texture""]",0
+P501217,familia_P501217,bareMinerals,Makeup,Lip,Lip Liner,g,1.3,16.153846153846153,21.0,"[""clean at sephora"", ""cruelty-free"", ""hydrating"", ""long-wearing"", ""vegan""]",1
+P501243,familia_P501243,goop,Skincare,Treatments,Face Serums,mL,30.0,3.2666666666666666,98.0,"[""aha/glycolic acid"", ""best for dry, combo, normal skin"", ""clean at sephora"", ""good for: dark spots"", ""good for: dullness/uneven texture"", ""hyaluronic acid""]",0
+P501254,familia_P501254,Glow Recipe,Skincare,Treatments,Facial Peels,mL,60.0,0.6666666666666666,40.0,"[""aha/glycolic acid"", ""clean + planet positive"", ""good for: dryness"", ""good for: dullness/uneven texture"", ""good for: pores"", ""hyaluronic acid""]",1
+P501288,familia_P501288,Paula's Choice,Skincare,Eye Care,Eye Creams & Treatments,mL,15.0,2.6,39.0,"[""fragrance free"", ""good for: dark circles"", ""good for: dullness/uneven texture"", ""good for: loss of firmness"", ""hyaluronic acid"", ""vitamin c""]",1
+P501421,familia_P501421,EADEM,Skincare,Cleansers,Face Wash & Cleansers,mL,100.0,0.3,30.0,"[""best for oily, combo, normal skin"", ""clean at sephora"", ""good for: dryness"", ""good for: dullness/uneven texture"", ""hydrating"", ""vegan""]",1
+P501451,familia_P501451,Saie,Makeup,Lip,Lipstick,g,2.0,12.0,24.0,"[""clean + planet positive"", ""full coverage"", ""hyaluronic acid"", ""matte finish"", ""stick formula"", ""without silicones""]",1
+P501496,familia_P501496,SEPHORA COLLECTION,Makeup,Lip,Lipstick,g,3.5,4.285714285714286,15.0,"[""clean at sephora"", ""hydrating"", ""long-wearing"", ""satin finish"", ""stick formula"", ""vegan""]",1
+P501504,familia_P501504,Laura Mercier,Makeup,Lip,Lipstick,g,2.0,16.0,32.0,"[""fragrance free"", ""hydrating"", ""long-wearing"", ""matte finish"", ""vitamin c"", ""without mineral oil""]",0
+P501516,familia_P501516,TOM FORD,Makeup,Eye,Eyebrow,g,8.0,6.875,55.0,"[""long-wearing"", ""natural finish"", ""without parabens"", ""without sulfates sls & sles""]",0
+P501572,familia_P501572,MILK MAKEUP,Makeup,Eye,Eyeliner,g,0.35,62.85714285714286,22.0,"[""clean at sephora"", ""cruelty-free"", ""long-wearing"", ""vegan"", ""waterproof"", ""without parabens""]",1
+P501588,familia_P501588,Yves Saint Laurent,Makeup,Lip,Lipstick,g,2.8,16.071428571428573,45.0,"[""full coverage"", ""hydrating"", ""satin finish"", ""without formaldehydes"", ""without parabens"", ""without phthalates""]",0
+P501592,familia_P501592,KVD Beauty,Makeup,Lip,Liquid Lipstick,mL,7.0,3.2857142857142856,23.0,"[""cruelty-free"", ""liquid formula"", ""long-wearing"", ""matte finish"", ""vegan""]",0
+P501760,familia_P501760,Glow Recipe,Skincare,Eye Care,Eye Creams & Treatments,mL,15.0,2.533333333333333,38.0,"[""clean + planet positive"", ""good for: dark circles"", ""good for: dryness"", ""hyaluronic acid"", ""niacinamide"", ""vitamin c""]",1
+P502442,familia_P502442,Natasha Denona,Makeup,Lip,Lipstick,g,3.5,7.714285714285714,27.0,"[""cruelty-free"", ""high shine finish"", ""hydrating"", ""long-wearing"", ""vegan"", ""without parabens""]",1
+P502461,familia_P502461,GXVE BY GWEN STEFANI,Makeup,Lip,Lip Liner,g,0.27,81.48148148148148,22.0,"[""clean at sephora"", ""cruelty-free"", ""matte finish"", ""vegan""]",0
+P502710,familia_P502710,The INKEY List,Skincare,Treatments,Face Serums,mL,30.0,0.5996666666666666,17.99,"[""best for oily skin"", ""clean at sephora"", ""cruelty-free"", ""good for: acne/blemishes"", ""good for: pores"", ""niacinamide""]",0
+P502758,familia_P502758,StriVectin,Skincare,Eye Care,Eye Creams & Treatments,mL,15.0,4.333333333333333,65.0,"[""cruelty-free"", ""good for: dark circles"", ""good for: dullness/uneven texture"", ""hydrating"", ""vitamin c"", ""without parabens""]",1
+P503333,familia_P503333,SIMIHAZE BEAUTY,Makeup,Cheek,Blush,mL,2.6,13.461538461538462,35.0,"[""hyaluronic acid"", ""hydrating"", ""liquid formula"", ""medium coverage"", ""natural finish""]",1
+P503642,familia_P503642,Biossance,Skincare,Moisturizers,Moisturizers,mL,50.0,1.12,56.0,"[""best for normal skin"", ""clean + planet positive"", ""good for: anti-aging"", ""good for: dryness"", ""vegan"", ""vitamin c""]",0
+P503652,familia_P503652,TULA Skincare,Skincare,Moisturizers,Moisturizers,g,42.0,1.380952380952381,58.0,"[""best for dry, combo, normal skin"", ""clean at sephora"", ""collagen"", ""cruelty-free"", ""good for: dryness"", ""hyaluronic acid""]",0
+P503657,familia_P503657,Caudalie,Skincare,Moisturizers,Moisturizers,mL,50.0,2.58,129.0,"[""clean + planet positive"", ""good for: anti-aging"", ""good for: dark spots"", ""good for: dullness/uneven texture"", ""refill available"", ""vegan""]",1
+P503693,familia_P503693,Drunk Elephant,Skincare,Treatments,Face Serums,mL,50.0,1.36,68.0,"[""cream formula"", ""good for: dark spots"", ""good for: dullness/uneven texture"", ""good for: pores"", ""good for: redness"", ""salicylic acid""]",0
+P503714,familia_P503714,Rare Beauty by Selena Gomez,Makeup,Eye,Under-Eye Concealer,mL,4.0,6.0,24.0,"[""hydrating"", ""light coverage"", ""liquid formula"", ""radiant finish"", ""vegan"", ""without parabens""]",0
+P503762,familia_P503762,Ami Colé,Makeup,Eye,Mascara,mL,9.0,2.111111111111111,19.0,"[""allure 2022 best of beauty award winner"", ""black owned at sephora"", ""clean at sephora"", ""cruelty-free"", ""vegan""]",0
+P503809,familia_P503809,First Aid Beauty,Skincare,Treatments,Face Serums,mL,30.0,1.4666666666666666,44.0,"[""best for dry, combo, normal skin"", ""clean at sephora"", ""collagen"", ""cruelty-free"", ""fragrance free"", ""good for: anti-aging""]",1
+P503814,familia_P503814,Dermalogica,Skincare,Treatments,Face Serums,mL,30.0,3.066666666666667,92.0,"[""good for: anti-aging"", ""good for: dark spots"", ""good for: dullness/uneven texture"", ""good for: pores"", ""retinol"", ""vegan""]",1
+P503827,familia_P503827,Summer Fridays,Skincare,Treatments,Face Serums,mL,30.0,2.3,69.0,"[""clean at sephora"", ""good for: anti-aging"", ""good for: dullness/uneven texture"", ""niacinamide"", ""retinol"", ""vegan""]",1
+P503891,familia_P503891,innisfree,Skincare,Moisturizers,Moisturizers,mL,50.0,0.58,29.0,"[""best for dry, combo, normal skin"", ""good for: dryness"", ""hyaluronic acid"", ""hydrating"", ""without mineral oil"", ""without parabens""]",1
+P503896,familia_P503896,Kosas,Makeup,Face,Highlighter,mL,30.0,1.2666666666666666,38.0,"[""clean + planet positive"", ""hypoallergenic"", ""liquid formula"", ""radiant finish"", ""without mineral oil"", ""without silicones""]",0
+P504007,familia_P504007,Dr. Jart+,Skincare,Moisturizers,Moisturizers,mL,50.0,0.96,48.0,"[""best for dry, combo, normal skin"", ""cream formula"", ""good for: dryness"", ""good for: dullness/uneven texture"", ""good for: loss of firmness""]",1
+P504012,familia_P504012,Laura Mercier,Makeup,Face,Foundation,mL,30.0,1.6,48.0,"[""liquid formula"", ""long-wearing"", ""medium coverage"", ""natural finish"", ""vegan"", ""waterproof""]",0
+P504037,familia_P504037,Too Faced,Makeup,Face,Setting Spray & Powder,mL,113.1,0.3006189213085765,34.0,"[""cruelty-free"", ""long-wearing"", ""natural finish"", ""without parabens"", ""without silicones""]",0
+P504059,familia_P504059,MARA,Skincare,Treatments,Face Serums,mL,30.0,3.2,96.0,"[""good for: anti-aging"", ""good for: dark spots"", ""good for: dullness/uneven texture"", ""hydrating"", ""vegan"", ""vitamin c""]",1
+P504072,familia_P504072,Too Faced,Makeup,Cheek,Blush,g,4.82,6.016597510373444,29.0,"[""cruelty-free"", ""matte finish"", ""pressed powder formula"", ""satin finish"", ""vegan"", ""without parabens""]",1
+P504152,familia_P504152,GXVE BY GWEN STEFANI,Makeup,Eye,Mascara,mL,8.0,2.5,20.0,"[""clean at sephora"", ""cruelty-free"", ""curling"", ""lengthening"", ""vegan""]",0
+P504523,familia_P504523,Glossier,Skincare,Moisturizers,Face Oils,mL,30.0,0.8666666666666667,26.0,"[""best for dry, combo, normal skin"", ""clean at sephora"", ""cruelty-free"", ""good for: dullness/uneven texture"", ""hydrating"", ""vegan""]",0
+P504609,familia_P504609,LAWLESS,Makeup,Lip,Lip Balm & Treatment,g,2.9,8.965517241379311,26.0,"[""clean at sephora"", ""cruelty-free"", ""high shine finish"", ""hydrating"", ""plumping"", ""vegan""]",0
+P504639,familia_P504639,OLEHENRIKSEN,Skincare,Eye Care,Eye Creams & Treatments,g,3.6,9.444444444444445,34.0,"[""clean at sephora"", ""good for: dark circles"", ""good for: dryness"", ""good for: dullness/uneven texture"", ""vegan"", ""vitamin c""]",1
+P504786,familia_P504786,Glossier,Skincare,Cleansers,Exfoliators,mL,130.0,0.2,26.0,"[""aha/glycolic acid"", ""clean at sephora"", ""cruelty-free"", ""good for: dullness/uneven texture"", ""salicylic acid"", ""vegan""]",0
+P504800,familia_P504800,Glossier,Makeup,Eye,Eyeshadow,mL,3.5,5.142857142857143,18.0,"[""liquid formula"", ""long-wearing"", ""matte finish"", ""vegan""]",0
+P504872,familia_P504872,Fenty Beauty by Rihanna,Makeup,Lip,Liquid Lipstick,g,5.5,5.2727272727272725,29.0,[],0
+P504886,familia_P504886,MILK MAKEUP,Makeup,Face,Setting Spray & Powder,mL,85.0,0.4470588235294118,38.0,"[""alcohol free"", ""clean at sephora"", ""cruelty-free"", ""good for: pores"", ""matte finish"", ""vegan""]",1
+P505023,familia_P505023,Benefit Cosmetics,Skincare,Masks,Face Masks,mL,75.0,0.52,39.0,"[""good for: dullness/uneven texture"", ""good for: pores""]",1
+P505129,familia_P505129,Givenchy,Makeup,Face,Concealer,mL,11.0,3.363636363636364,37.0,"[""cream formula"", ""good for: acne/blemishes"", ""good for: dark circles"", ""hydrating"", ""medium coverage"", ""radiant finish""]",1
+P505145,familia_P505145,BeautyBio,Skincare,Cleansers,Toners,mL,50.0,0.98,49.0,"[""alcohol free"", ""cruelty-free"", ""good for: redness"", ""hydrating"", ""plumping"", ""vegan""]",1
+P505338,familia_P505338,alpyn beauty,Skincare,Cleansers,Exfoliators,mL,118.0,0.3305084745762712,39.0,"[""best for oily, combo, normal skin"", ""clean + planet positive"", ""cruelty-free"", ""good for: acne/blemishes"", ""good for: pores"", ""salicylic acid""]",1
+P505408,familia_P505408,goop,Skincare,Eye Care,Eye Creams & Treatments,mL,15.0,3.8666666666666663,58.0,"[""cruelty-free"", ""good for: dark circles"", ""good for: dryness"", ""good for: dullness/uneven texture"", ""niacinamide"", ""vitamin c""]",0
+P505711,familia_P505711,The INKEY List,Skincare,Sunscreen,Face Sunscreen,mL,50.0,0.2998,14.99,"[""clean at sephora"", ""cruelty-free"", ""hydrating"", ""spf"", ""uv protection"", ""vegan""]",1
+P61005,familia_P61005,bareMinerals,Makeup,Face,Setting Spray & Powder,g,0.85,29.411764705882355,25.0,"[""clean at sephora"", ""loose powder formula"", ""radiant finish"", ""vegan"", ""without parabens"", ""without silicones"", ""without sulfates sls & sles""]",1
+P63087293,familia_P63087293,stila,Makeup,Eye,Eyeshadow,mL,4.5,5.555555555555555,25.0,[],1
+P73124556,familia_P73124556,Fenty Beauty by Rihanna,Makeup,Face,Highlighter,g,7.1,4.507042253521127,32.0,[],0
+P74520,familia_P74520,Too Faced,Makeup,Lip,Lip Gloss,mL,4.1,6.341463414634147,26.0,"[""cruelty-free"", ""high shine finish"", ""hydrating"", ""plumping"", ""without parabens""]",0
+P9214873437,familia_P9214873437,HUDA BEAUTY,Makeup,Face,Setting Spray & Powder,mL,100.0,0.35,35.0,[],0
+P94812,familia_P94812,Clarins,Skincare,Cleansers,Face Wash & Cleansers,mL,127.0,0.3070866141732283,39.0,"[""good for: dullness/uneven texture"", ""good for: pores"", ""without mineral oil"", ""without parabens""]",1
