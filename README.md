@@ -90,7 +90,7 @@ Projeto-Sephora-Skincare/
 
 ## 👩‍💻 Divisão de tarefas
 
-### P1 — Preparação e validação dos dados · *Cibelle Pires*
+### P1 — Preparação e validação dos dados · *Giovana Faleiro*
 - [ ] Revisar o dataset de skincare já pré-processado.
 - [ ] Confirmar as features utilizadas e a variável-alvo Y (avaliação alta ou não alta).
 - [ ] Separar a feature experimental (inicialmente preço) das demais características.
@@ -140,7 +140,7 @@ Projeto-Sephora-Skincare/
 
 **Entrega:** códigos E3/E4, diagramas das arquiteturas e documentação de suas diferenças.
 
-### P5 — Execução dos experimentos e baselines · *Giovana Faleiro*
+### P5 — Execução dos experimentos e baselines · *Júlia Biancolini*
 - [ ] Organizar um executor único para E1, E2, E3 e E4.
 - [ ] Garantir mesmas partições, perda, otimizador, critérios de parada e orçamento de treinamento.
 - [ ] Executar cada arquitetura com três seeds, se viável.
