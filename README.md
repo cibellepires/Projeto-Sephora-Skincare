@@ -117,14 +117,16 @@ Projeto-Sephora-Skincare/
 **Entrega:** análise estatística, gráficos, justificativa da feature experimental e interpretação das possíveis interações.
 
 ### P3 — Implementação da MLP e integração inicial · *Felipe Rodrigues*
-- [ ] Implementar uma MLP base com arquitetura 64 → 32 → 1.
-- [ ] Configurar `BCEWithLogitsLoss`.
-- [ ] Utilizar AdamW, learning rate 0,001, batch size 32 e early stopping.
-- [ ] Implementar treinamento, validação, registro de loss e salvamento do melhor checkpoint.
-- [ ] Implementar o experimento E1 (sem a feature experimental).
-- [ ] Implementar o experimento E2 (feature experimental concatenada na entrada).
-- [ ] Permitir configuração de seed, dropout e quantidade de épocas.
-- [ ] Disponibilizar o treinamento de forma reutilizável pelas outras arquiteturas.
+- [x] Implementar uma MLP base com arquitetura 64 → 32 → 1.
+- [x] Configurar `BCEWithLogitsLoss`.
+- [x] Utilizar AdamW, learning rate 0,001, batch size 32 e early stopping.
+- [x] Implementar treinamento, validação, registro de loss e salvamento do melhor checkpoint.
+- [x] Implementar o experimento E1 (sem a feature experimental).
+- [x] Implementar o experimento E2 (feature experimental concatenada na entrada).
+- [x] Permitir configuração de seed, dropout e quantidade de épocas.
+- [x] Disponibilizar o treinamento de forma reutilizável pelas outras arquiteturas.
+
+📄 Guia para P4/P5: [`docs/p3_mlp_trainer.md`](docs/p3_mlp_trainer.md) · código: `python scripts/run_e1_e2.py --synthetic` · testes: `python -m pytest tests -q`
 
 **Entrega:** código reutilizável da MLP, experimentos E1/E2, checkpoints e históricos de treinamento.
 
