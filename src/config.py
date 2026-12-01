@@ -11,9 +11,16 @@ PREDICTIONS = RESULTS / "predictions"
 HISTORIES = RESULTS / "histories"
 FIGURES = RESULTS / "figures"
 
-# Feature experimental e alvo (P1 confirma)
-EXPERIMENTAL_FEATURE = "price_usd"
-TARGET = "y_high_rating"
+CV_DIR = DATA_PROCESSED / "validacao_cruzada"  # fold_00 … fold_09 (transformações ajustadas por fold)
+DOCS_DIR = DATA_PROCESSED / "documentacao"
+N_FOLDS = 10
+
+# Feature experimental e alvo (contrato definido por P1 — ver data/processed/LEIA-ME.txt)
+# Preço principal = US$/mL ou US$/g; alternativa de preço total da embalagem: "numericas__price_usd"
+EXPERIMENTAL_FEATURE = "numericas__preco_por_unidade"
+TARGET = "y"  # 1 se rating >= 4.5
+# Colunas que NUNCA entram em X (rastreabilidade / índice de validação)
+NON_FEATURE_COLUMNS = ["product_id", "family_id", "y", "fold"]
 
 # Treinamento (regras de integração)
 SEEDS = [42, 123, 2024]

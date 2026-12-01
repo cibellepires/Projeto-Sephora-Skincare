@@ -1,0 +1,7 @@
+﻿feature,subconjunto,n,spearman,ic95_inf,ic95_sup,p_valor
+preco_por_unidade,todos,2109,-0.0394873,-0.0843789,0.00267369,0.0698256
+preco_por_unidade,unidade=g,537,0.0631194,-0.024413,0.151126,0.144089
+preco_por_unidade,unidade=mL,1572,-0.0453417,-0.096588,0.00445797,0.0723004
+price_usd,todos,2109,0.188308,0.144214,0.22833,2.7617e-18
+price_usd,unidade=g,537,0.158843,0.0717982,0.239921,0.000219169
+price_usd,unidade=mL,1572,0.205992,0.158053,0.256559,1.59223e-16

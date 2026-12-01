@@ -101,15 +101,17 @@ Projeto-Sephora-Skincare/
 
 **Entrega:** dataset validado, partições fixas, grupos de features e documentação das entradas e saídas.
 
-### P2 — Análise estatística e seleção da feature · *Júlia Biancolini*
-- [ ] Analisar a relação entre preço e avaliação dos produtos.
-- [ ] Calcular a correlação de Spearman entre preço e rating original.
-- [ ] Investigar a associação entre preço e a classe binária.
-- [ ] Identificar, como análise complementar, outras features com poder preditivo individual relevante.
-- [ ] Para variáveis categóricas, usar medidas apropriadas (informação mútua, desempenho univariado em validação), sem interpretar códigos de categorias como quantidades.
-- [ ] Selecionar qualquer feature adicional utilizando somente dados de desenvolvimento.
-- [ ] Investigar se existem relações diferentes entre preço e avaliação nas categorias de skincare.
-- [ ] Formular expectativas sobre quais arquiteturas poderiam aprender essas relações.
+### P2 — Análise estatística e seleção da feature · *Cibelle Pires*
+- [x] Analisar a relação entre preço e avaliação dos produtos.
+- [x] Calcular a correlação de Spearman entre preço e rating original.
+- [x] Investigar a associação entre preço e a classe binária.
+- [x] Identificar, como análise complementar, outras features com poder preditivo individual relevante.
+- [x] Para variáveis categóricas, usar medidas apropriadas (informação mútua, desempenho univariado em validação), sem interpretar códigos de categorias como quantidades.
+- [x] Selecionar qualquer feature adicional utilizando somente dados de desenvolvimento.
+- [x] Investigar se existem relações diferentes entre preço e avaliação nas categorias de skincare.
+- [x] Formular expectativas sobre quais arquiteturas poderiam aprender essas relações.
+
+📄 Resultados: [`reports/p2_analise_estatistica.md`](reports/p2_analise_estatistica.md) · código: `python -m src.analysis.feature_analysis`
 
 **Métricas:** Spearman, intervalos de confiança, informação mútua (quando apropriada) e ROC-AUC univariada.
 **Entrega:** análise estatística, gráficos, justificativa da feature experimental e interpretação das possíveis interações.

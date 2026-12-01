@@ -1,0 +1,12 @@
+﻿modelo,auc_oof,auc_media_folds,auc_dp_folds,logloss_media_folds,ganho_logloss_vs_prior
+categoria,0.635733,0.644758,0.0529209,0.536175,0.0244584
+logística sem preço,0.750836,0.753499,0.0531035,0.491596,0.0690368
+boosting sem preço,0.742294,0.742653,0.0477696,0.514908,0.0457254
+categoria + preço/unidade,0.646336,0.653452,0.0536775,0.534893,0.0257403
+categoria + preço/unidade + categoria × preço/unidade,0.647556,0.652435,0.0434688,0.534568,0.0260651
+logística com preço/unidade,0.751138,0.753427,0.0527026,0.491548,0.069085
+boosting com preço/unidade,0.738961,0.738207,0.0413934,0.518148,0.042485
+categoria + preço embalagem,0.659343,0.662834,0.0494068,0.531203,0.0294301
+categoria + preço embalagem + categoria × preço embalagem,0.655672,0.659662,0.0475434,0.534099,0.0265344
+logística com preço embalagem,0.75132,0.753936,0.050961,0.491309,0.069324
+boosting com preço embalagem,0.743573,0.742475,0.044136,0.516274,0.0443594

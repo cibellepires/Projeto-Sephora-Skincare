@@ -1,0 +1,7 @@
+﻿grupo,rotulo,comparacao,delta_auc,delta_auc_ic95_inf,delta_auc_ic95_sup,delta_auc_p,folds_auc_maior,reducao_logloss,reducao_logloss_ic95_inf,reducao_logloss_ic95_sup,reducao_logloss_p,auc_oof_completo
+marca,Marca,completo vs sem marca,0.0410912,0.0244845,0.0576978,0.000335373,10,0.0217521,0.00323631,0.0402679,0.0261505,0.751138
+highlights,Highlights,completo vs sem highlights,0.0280862,-0.00989041,0.0660628,0.128653,7,0.00948895,-0.0282051,0.047183,0.582971,0.751138
+categorias,Categorias (3 níveis),completo vs sem categorias,0.0245181,0.0030776,0.0459585,0.0293638,10,0.0134449,-0.00160578,0.0284955,0.0740258,0.751138
+quantidade,Quantidade,completo vs sem quantidade,-9.99188e-06,-0.00297761,0.00295763,0.994089,5,0.000204663,-0.00224299,0.00265232,0.85417,0.751138
+preco_por_unidade,Preço por unidade,completo vs sem preco_por_unidade,-7.23118e-05,-0.00249116,0.00234654,0.947561,5,4.82113e-05,-0.00166291,0.00175933,0.950573,0.751138
+unidade,Unidade,completo vs sem unidade,-0.0014567,-0.0058311,0.00291771,0.470511,5,-0.00108614,-0.00407916,0.00190687,0.432897,0.751138
