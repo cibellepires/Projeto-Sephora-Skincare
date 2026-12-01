@@ -7,7 +7,7 @@ venv/
 
 # Dados e artefatos grandes
 data/raw/*
-data/processed/*
+# data/processed/*
 results/checkpoints/*
 !**/.gitkeep
 *.pt

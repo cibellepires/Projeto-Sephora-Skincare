@@ -1,0 +1,43 @@
+﻿id_a,nome_a,id_b,nome_b,similaridade_nome
+P384537,GENIUS Ultimate Anti-Aging Cream,P388262,GENIUS Ultimate Anti-Aging Eye Cream,0.9412
+P470507,The Cream with TFC8 Face Moisturizer,P470509,The Rich Cream with TFC8 Face Moisturizer,0.9351
+P393325,Beyond Perfecting Foundation + Concealer,P426374,Beyond Perfecting Powder Foundation + Concealer,0.9157
+P122651,Clarifying Lotion 1,P122876,Clarifying Lotion 4,0.9474
+P122651,Clarifying Lotion 1,P122881,Clarifying Lotion 3,0.9474
+P122651,Clarifying Lotion 1,P122882,Clarifying Lotion 2,0.9474
+P122774,All About Eyes Eye Cream,P174502,All About Eyes Rich Eye Cream,0.9057
+P122876,Clarifying Lotion 4,P122881,Clarifying Lotion 3,0.9474
+P122876,Clarifying Lotion 4,P122882,Clarifying Lotion 2,0.9474
+P122881,Clarifying Lotion 3,P122882,Clarifying Lotion 2,0.9474
+P122900,Dramatically Different Moisturizing Gel,P381030,Dramatically Different Moisturizing Lotion+,0.9136
+P122900,Dramatically Different Moisturizing Gel,P398717,Dramatically Different Moisturizing Cream,0.925
+P126301,Take The Day Off Cleansing Balm Makeup Remover,P384821,Take The Day Off Cleansing Oil Makeup Remover,0.9451
+P126301,Take The Day Off Cleansing Balm Makeup Remover,P503747,Take The Day Off Charcoal Cleansing Balm Makeup Remover,0.9109
+P473267,Smart Clinical Repair Wrinkle Correcting Serum,P479734,Smart Clinical Repair Wrinkle Correcting Eye Cream,0.9167
+P473267,Smart Clinical Repair Wrinkle Correcting Serum,P500718,Smart Clinical Repair Wrinkle Correcting Cream,0.9348
+P479734,Smart Clinical Repair Wrinkle Correcting Eye Cream,P500718,Smart Clinical Repair Wrinkle Correcting Cream,0.9583
+P467749,Resveratrol Lift Retinol Alternative Firming Night Moisturizer,P467750,Resveratrol Lift Retinol Alternative Firming Cashmere Moisturizer,0.9134
+P474938,Vinopure Natural Salicylic Acid Pore Minimizing Serum,P474939,Vinopure Natural Salicylic Acid Pore Minimizing Toner,0.9434
+P423688,Daily Microfoliant Exfoliator,P500240,Daily Milkfoliant Exfoliator,0.9123
+P443370,BioLumin-C Vitamin C Serum,P453930,Biolumin-C Vitamin C Eye Serum,0.9286
+P472977,Rouge Dior Forever Liquid Transfer-Proof Lipstick,P500997,Rouge Dior Forever Transfer-Proof Lipstick,0.9231
+P504007,Ceramidin Skin Barrier Moisturizing Cream,P504042,Ceramidin Skin Barrier Moisturizing Mask,0.9136
+P419221,Umbra Tinte Physical Daily Defense SPF 30,P419222,Umbra Sheer Physical Daily Defense SPF 30,0.9024
+P406529,Advanced Night Micro Cleansing Balm,P408273,Advanced Night Micro Cleansing Foam,0.9429
+P448881,Le Rouge Deep Velvet Matte Lipstick,P474948,Le Rouge Sheer Velvet Matte Lipstick,0.9296
+P500117,N°38 Facial Sunscreen Mist with SPF 38,P500778,N°39 Facial Sunscreen Mist with SPF 39,0.9459
+P420411,Confession Ultra Slim High Intensity Refillable Lipstick,P469476,Confession Ultra Slim High Intensity Refillable Lipstick - Red 0,0.9492
+P482693,Water Bank Blue Hyaluronic Cream Moisturizer,P482695,Water Bank Blue Hyaluronic Gel Moisturizer,0.9302
+P109936,Tinted Moisturizer Natural Skin Perfector Broad Spectrum SPF 30,P140906,Tinted Moisturizer Oil Free Natural Skin Perfector Broad Spectrum SPF 20,0.9185
+P409816,Plantscription SPF 25 Power Anti-Aging Oil-Free Cream,P409834,Plantscription SPF 25 Power Anti-Aging Cream,0.9072
+P434360,High-Potency Night-a-Mins Resurfacing Cream with Fruit-Derived AHAs,P434361,High-Potency Night-A-Mins Oil-Free Resurfacing Cream with Fruit Derived AHAs,0.9371
+P453823,Vital-E Antioxidant Recovery Eye Cream,P453824,Vital-E Antioxidant Recovery Cream,0.9444
+P281411,Cream Lip Stain Liquid Lipstick,P443317,Cream Lip Shine Liquid Lipstick,0.9355
+P448200,Benefiance Wrinkle Smoothing Cream,P448203,Benefiance Wrinkle Smoothing Eye Cream,0.9444
+P482739,Urban Environment Oil-Free Sunscreen Broad-Spectrum SPF 42,P482741,Urban Environment Oil-Free Mineral Sunscreen Broad-Spectrum SPF 42,0.9355
+P481833,Concentrated Ginseng Renewing Cream,P502395,Concentrated Ginseng Renewing Serum,0.9143
+P447199,Super Glow Hyaluronic Self-Tan Serum,P456989,Super Glow Body Hyaluronic Self-Tan Serum,0.9351
+P475181,Glow + Get It Cooling & Brightening Eye Balm,P475190,Rose Glow + Get It Cooling & Brightening Eye Balm,0.9412
+P442830,100% Plant-Derived Squalane,P455900,100% Plant-Derived Hemi-Squalane,0.9123
+P460578,GOOPGENES All-In-One Nourishing Face Cream,P461165,GOOPGENES All-In-One Nourishing Eye Cream,0.9398
+P262113,Amazonian Clay Matte Waterproof Bronzer,P99809,Amazonian Clay Waterproof Bronzer,0.9167

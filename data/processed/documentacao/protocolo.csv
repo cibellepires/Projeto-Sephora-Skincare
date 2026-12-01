@@ -1,0 +1,10 @@
+﻿parametro,valor
+produtos_elegiveis,2637
+desenvolvimento,2109
+teste_reservado,528
+seed,42
+nota_alta,4.5
+min_avaliacoes,20
+folds,10
+entrada_sha256,d5ddb391be522e7bfcecbba93dd61129217c1381bf14a7580c0f6097ac8da063
+padronizacao,log1p + StandardScaler nas numéricas; binárias em 0/1

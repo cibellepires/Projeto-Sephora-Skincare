@@ -1,0 +1,44 @@
+﻿ARQUIVOS SEPHORA — DADOS PRONTOS EM CSV
+
+2.637 produtos; 2.109 em desenvolvimento (nome dos arquivos: treino) e 528 em teste reservado.
+Uma linha representa um produto. y=1 quando rating>=4,5; y=0 caso contrário.
+Preço principal = USD por mL ou g, com unidade codificada. Massa e volume não foram convertidos entre si.
+Miniaturas/viagem, aparelhos/acessórios, kits/conjuntos, suplementos e dados sem elegibilidade foram excluídos.
+Regras conservadoras e casos não resolvidos estão documentados; não houve imputação de preço/tamanho/nota.
+
+COMEÇAR PELOS ARQUIVOS:
+  treino_com_preco_padronizado.csv e teste_com_preco_padronizado.csv: MLP/logística, ajuste final.
+  treino_com_preco_sem_padronizacao.csv e teste_com_preco_sem_padronizacao.csv: versão sem escala.
+  treino_sem_preco_* e teste_sem_preco_*: comparação central, mesmos produtos e ordem.
+  *_somente_preco_e_unidade_*: referência de preço com contexto de unidade.
+  *_preco_embalagem_*: alternativa de preço total usando a mesma população.
+
+ANTES DO MODELO:
+  REMOVA as colunas product_id, family_id, y e fold (se houver) das entradas X.
+  y é o alvo. IDs são rastreabilidade. fold é índice de validação, nunca feature.
+  Todas as colunas restantes dos arquivos treino/teste numéricos são features prontas.
+  Exemplo:
+      import pandas as pd
+      d = pd.read_csv('treino_com_preco_padronizado.csv')
+      y = d['y'].to_numpy()
+      X = d.drop(columns=['product_id','family_id','y','fold'], errors='ignore').to_numpy(dtype='float32')
+
+VALIDAÇÃO CRUZADA SEM VAZAMENTO:
+  Para comparar/selecionar modelos, use validacao_cruzada/fold_00 a fold_09.
+  Cada pasta tem treino/validacao, com/sem preço, com/sem padronização.
+  Cada transformação foi ajustada SOMENTE no treino daquele fold.
+  Não divida em folds as matrizes globais já codificadas/padronizadas da raiz.
+  Número de features pode variar entre folds; use X_treino.shape[1] na MLP.
+  Não use teste externo para escolha de parâmetros ou early stopping.
+  Depois de escolher configurações, use os arquivos da raiz para ajuste final e teste único.
+
+BASES LEGÍVEIS E AUDITORIA:
+  desenvolvimento_legivel.csv e teste_reservado_legivel.csv mantêm categorias/atributos legíveis.
+  base_limpa_auditoria.csv tem nota, reviews e outras colunas ORIGINAIS; NÃO usar diretamente como X.
+  documentacao contém exclusões/motivos, famílias, casos ambíguos separados e partições.
+  Pares de nomes próximos não são equivalências confirmadas; veja familias_candidatas_revisao.csv.
+
+Codificação: UTF-8 com BOM; separador vírgula; decimal ponto. Não converter US$/g em US$/mL.
+Padronizado significa log1p + StandardScaler nas numéricas, não escala de 0 a 1.
+O preço é o do catálogo; notas são opiniões, não medidas de eficácia clínica.
+Nenhum classificador foi treinado e nenhum CSV original foi sobrescrito.
