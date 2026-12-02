@@ -9,7 +9,8 @@ import torch
 from torch import nn
 
 from src import config
-from src.models.mlp import BaseFusionMLP, DEFAULT_HIDDEN_SIZES, dense_block, mlp_trunk, register_model
+from src.models.mlp import (BaseFusionMLP, DEFAULT_HIDDEN_SIZES, MLPEarlyFusion, MLPWithoutFeature, dense_block,
+                            mlp_trunk, register_model)
 
 
 @register_model("E3")
@@ -44,3 +45,28 @@ class MLPLateAdditiveFusion(BaseFusionMLP):
 
     def forward(self, x_base: torch.Tensor, x_exp: torch.Tensor | None = None) -> torch.Tensor:
         return (self.base(x_base) + self.experimental(self._require_exp(x_exp))).squeeze(-1)
+
+
+@register_model("E1m")
+class MLPWithoutBrand(MLPWithoutFeature):
+    """Controle sem acesso às colunas de marca."""
+
+
+@register_model("E2m")
+class MLPEarlyBrandFusion(MLPEarlyFusion):
+    """Marca concatenada às entradas."""
+
+
+@register_model("E3m")
+class MLPIntermediateBrandFusion(MLPIntermediateFusion):
+    """Marca concatenada à saída do primeiro bloco."""
+
+
+@register_model("E4m")
+class MLPLateAdditiveBrandFusion(MLPLateAdditiveFusion):
+    """Marca em ramo aditivo com a largura de referência."""
+
+
+@register_model("E4m_cap")
+class MLPLateAdditiveBrandFusionMatched(MLPLateAdditiveFusion):
+    """Marca em ramo aditivo com largura ajustada por fold."""
