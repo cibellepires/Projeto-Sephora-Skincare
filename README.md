@@ -254,6 +254,10 @@ O estudo estará completo quando conseguir demonstrar, com métricas, curvas de 
 
 ---
 
+## Entrega de P4 e P5 a P6
+
+A entrega integrada usa E4 com dez unidades no experimento principal de preço. O protocolo, o inventário de artefatos e a rodada de desenvolvimento com seis épocas fixas estão documentados no [guia de entrega a P6](docs/p5_entrega_p6.md).
+
 ## ⚙️ Como começar
 
 ```bash
