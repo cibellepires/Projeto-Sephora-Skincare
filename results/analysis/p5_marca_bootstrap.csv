@@ -1,0 +1,5 @@
+comparison,delta_auc_oof,ci95_low,ci95_high,n_products,n_families,n_resamples,bootstrap_seed,interpretation
+E2m-E1m,0.03959231,0.02583678,0.05389661,2109,2087,2000,42,favorece o primeiro
+E3m-E2m,-0.00475835,-0.01193366,0.00213326,2109,2087,2000,42,inconclusivo
+E4m-E2m,-0.00835240,-0.01669027,-0.00069669,2109,2087,2000,42,favorece o segundo
+E4m_cap-E2m,-0.00238399,-0.00766282,0.00254497,2109,2087,2000,42,inconclusivo
