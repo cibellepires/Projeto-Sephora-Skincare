@@ -23,14 +23,15 @@ TARGET = "y"  # 1 se rating >= 4.5
 NON_FEATURE_COLUMNS = ["product_id", "family_id", "y", "fold"]
 
 # Treinamento (regras de integração)
-SEEDS = [42, 123, 2024]
+SEEDS = [42, 123, 2024, 7, 99]
 BATCH_SIZE = 32
 LEARNING_RATE = 1e-3
+WEIGHT_DECAY = 1.0
 MAX_EPOCHS = 150
 PATIENCE = 15
 HIDDEN_1 = 64
 HIDDEN_2 = 32
-DROPOUT = 0.0
+DROPOUT = 0.2
 CLASSIFICATION_THRESHOLD = 0.5
 
 # Avaliação

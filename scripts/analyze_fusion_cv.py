@@ -9,7 +9,7 @@ import numpy as np
 import pandas as pd
 from sklearn.metrics import roc_auc_score
 
-from run_fusion_cv import MLP_EXPERIMENTS, config, prediction_metrics
+from run_fusion_cv import MLP_EXPERIMENTS, P4_SEEDS, config, prediction_metrics
 
 matplotlib.use("Agg")
 from matplotlib import pyplot as plt  # noqa: E402
@@ -40,7 +40,7 @@ def bootstrap_auc(predictions: pd.DataFrame, products: pd.DataFrame, n_resamples
     mlp_predictions = predictions[predictions["experiment"].isin(MLP_EXPERIMENTS)]
     scores = mlp_predictions.pivot(index="product_id", columns=["experiment", "seed"], values="y_prob")
     scores = scores.reindex(index=products["product_id"], columns=pd.MultiIndex.from_product(
-        [MLP_EXPERIMENTS, config.SEEDS], names=["experiment", "seed"],
+        [MLP_EXPERIMENTS, P4_SEEDS], names=["experiment", "seed"],
     )).to_numpy()
     labels = products["y"].to_numpy()
     families = products.groupby(["fold", "family_id"]).ngroup().to_numpy()
@@ -49,10 +49,10 @@ def bootstrap_auc(predictions: pd.DataFrame, products: pd.DataFrame, n_resamples
 
     def auc_deltas(weights: np.ndarray) -> list[float]:
         seed_aucs = [roc_auc_score(labels, column, sample_weight=weights) for column in scores.T]
-        means = np.asarray(seed_aucs).reshape(len(MLP_EXPERIMENTS), len(config.SEEDS)).mean(axis=1)
+        means = np.asarray(seed_aucs).reshape(len(MLP_EXPERIMENTS), len(P4_SEEDS)).mean(axis=1)
         return [means[first] - means[second] for first, second in positions]
 
-    rng = np.random.default_rng(config.SEEDS[0])
+    rng = np.random.default_rng(P4_SEEDS[0])
     samples = []
     for _ in range(n_resamples):
         drawn = np.concatenate([rng.choice(group, size=len(group), replace=True) for group in families_by_fold])

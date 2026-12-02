@@ -10,7 +10,7 @@ import torch
 from torch import nn
 
 from src import config
-from src.models.mlp import BaseFusionMLP, DEFAULT_HIDDEN_SIZES, dense_block, mlp_trunk, register_model
+from src.models.mlp import BaseFusionMLP, DEFAULT_HIDDEN_SIZES, MLPEarlyFusion, MLPWithoutFeature, dense_block, mlp_trunk, register_model
 
 
 @register_model("E3")
@@ -49,20 +49,27 @@ class MLPLateAdditiveFusion(BaseFusionMLP):
         hidden_sizes: Sequence[int] = DEFAULT_HIDDEN_SIZES,
         activation: str = "relu",
         dropout: float = config.DROPOUT,
-        price_hidden_size: int = 10,
+        price_hidden_size: int | None = None,
+        *,
+        exp_hidden_size: int | None = None,
     ) -> None:
+        if price_hidden_size is not None and exp_hidden_size is not None:
+            raise ValueError("Informe apenas um argumento para a largura experimental.")
+        width = exp_hidden_size if exp_hidden_size is not None else price_hidden_size
+        width = 10 if width is None else width
+        if width <= 0:
+            raise ValueError("A largura experimental deve ser > 0.")
+        width_key = "exp_hidden_size" if exp_hidden_size is not None else "price_hidden_size"
         super().__init__(in_base, in_exp, hidden_sizes=list(hidden_sizes), activation=activation, dropout=dropout,
-                         price_hidden_size=price_hidden_size)
-        if price_hidden_size <= 0:
-            raise ValueError("price_hidden_size deve ser > 0.")
+                         **{width_key: width})
 
         self.base_branch = nn.Sequential(
             mlp_trunk(in_base, hidden_sizes, activation, dropout),
             nn.Linear(hidden_sizes[-1], 1),
         )
         self.price_branch = nn.Sequential(
-            dense_block(in_exp, price_hidden_size, activation, dropout),
-            nn.Linear(price_hidden_size, 1),
+            dense_block(in_exp, width, activation, dropout),
+            nn.Linear(width, 1),
         )
 
     def forward(self, x_base: torch.Tensor, x_exp: torch.Tensor | None = None) -> torch.Tensor:
@@ -70,3 +77,41 @@ class MLPLateAdditiveFusion(BaseFusionMLP):
         if price.shape != (x_base.shape[0], self.in_exp):
             raise ValueError("x_exp deve ter shape (N, in_exp), com o mesmo N de x_base.")
         return (self.base_branch(x_base) + self.price_branch(price)).squeeze(-1)
+
+
+@register_model("E4-10")
+class MLPLateAdditivePrice10(MLPLateAdditiveFusion):
+    """Variante principal do preço, com dez unidades."""
+
+
+@register_model("E4-16")
+class MLPLateAdditivePrice16(MLPLateAdditiveFusion):
+    """Variante de sensibilidade do preço, com dezesseis unidades."""
+
+    def __init__(self, *args, exp_hidden_size: int = 16, **kwargs) -> None:
+        super().__init__(*args, exp_hidden_size=exp_hidden_size, **kwargs)
+
+
+@register_model("E1m")
+class MLPWithoutBrand(MLPWithoutFeature):
+    """Controle sem acesso às colunas de marca."""
+
+
+@register_model("E2m")
+class MLPEarlyBrandFusion(MLPEarlyFusion):
+    """Marca concatenada às entradas."""
+
+
+@register_model("E3m")
+class MLPIntermediateBrandFusion(MLPIntermediateFusion):
+    """Marca concatenada à saída do primeiro bloco."""
+
+
+@register_model("E4m")
+class MLPLateAdditiveBrandFusion(MLPLateAdditiveFusion):
+    """Marca em ramo aditivo com a largura de referência."""
+
+
+@register_model("E4m_cap")
+class MLPLateAdditiveBrandFusionMatched(MLPLateAdditiveFusion):
+    """Marca em ramo aditivo com largura ajustada por fold."""

@@ -12,6 +12,8 @@ Regras garantidas aqui
 ----------------------
 * Seleção de checkpoint e early stopping **somente** pela Log Loss (BCE) de validação.
 * ``Trainer.fit`` recusa partições chamadas ``"test"``: o teste só entra em ``predict_split`` depois do treino.
+* ``train_model_fixed`` treina por ``TrainConfig.max_epochs`` épocas, com apenas a partição de treino.
+  Salva ``final_model.pt`` e os históricos e metadados em uma execução com sufixo ``_fixed``.
 * ``train_loss`` do histórico é a Log Loss no treino **em modo eval** (sem dropout), calculada após cada época,
   para ser diretamente comparável à ``val_loss``; ``generalization_gap = val_loss - train_loss``.
   A média das perdas dos minibatches (modo train) fica em ``train_loss_running``.
@@ -46,6 +48,7 @@ from src.training.data import SplitData, make_dataloader
 
 HISTORY_COLUMNS = ["epoch", "train_loss", "val_loss", "generalization_gap", "train_loss_running",
                    "is_best", "epoch_time_seconds"]
+FIXED_HISTORY_COLUMNS = ["epoch", "train_loss", "train_loss_running", "epoch_time_seconds"]
 
 
 # --------------------------------------------------------------------------------------
@@ -79,7 +82,7 @@ class TrainConfig:
     """Hiperparâmetros de treino (padrões = regras de integração do projeto)."""
 
     lr: float = config.LEARNING_RATE
-    weight_decay: float = 0.01  # padrão do AdamW no PyTorch
+    weight_decay: float = config.WEIGHT_DECAY
     batch_size: int = config.BATCH_SIZE
     max_epochs: int = config.MAX_EPOCHS
     patience: int = config.PATIENCE
@@ -131,7 +134,7 @@ def run_name(experiment: str, seed: int, tag: Optional[str] = None) -> str:
 
 @dataclass
 class TrainResult:
-    model: nn.Module  # já com os pesos do melhor checkpoint
+    model: nn.Module  # pesos do checkpoint salvo
     history: pd.DataFrame
     metadata: dict[str, Any]
     checkpoint_path: Path
@@ -233,26 +236,45 @@ class Trainer:
         return {**self.config.to_dict(), **self._model_info(), "optimizer": "AdamW",
                 "loss": "BCEWithLogitsLoss"}
 
-    def _save_checkpoint(self, epoch: int, val_loss: float) -> None:
-        self.checkpoint_path.parent.mkdir(parents=True, exist_ok=True)
+    def _save_checkpoint(self, path: Path, epoch: int, **metrics: float) -> None:
+        path.parent.mkdir(parents=True, exist_ok=True)
         torch.save({
             "model_state_dict": self.model.state_dict(),
             "optimizer_state_dict": self.optimizer.state_dict(),
             "epoch": epoch,
-            "val_loss": val_loss,
+            **metrics,
             "config": self._hyperparameters(),
             "seed": self.seed,
             "experiment": self.experiment,
             "tag": self.tag,
             **self._model_info(),
-        }, self.checkpoint_path)
+        }, path)
 
-    def _write_history(self, rows: list[dict[str, Any]]) -> pd.DataFrame:
-        history = pd.DataFrame(rows, columns=HISTORY_COLUMNS)
-        self.history_path.parent.mkdir(parents=True, exist_ok=True)
-        history.to_csv(self.history_path, index=False)
-        history.to_json(self.history_path.with_suffix(".json"), orient="records", indent=2)
+    @staticmethod
+    def _write_history(rows: list[dict[str, Any]], path: Path, columns: list[str]) -> pd.DataFrame:
+        history = pd.DataFrame(rows, columns=columns)
+        path.parent.mkdir(parents=True, exist_ok=True)
+        history.to_csv(path, index=False)
+        history.to_json(path.with_suffix(".json"), orient="records", indent=2)
         return history
+
+    @staticmethod
+    def _write_metadata(metadata: dict[str, Any], path: Path) -> None:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps(metadata, indent=2, ensure_ascii=False, default=str), encoding="utf-8")
+
+    def _train_epoch(self, loader: DataLoader) -> float:
+        self.model.train()
+        running, seen = 0.0, 0
+        for xb, xe, y in loader:
+            xb, xe, y = xb.to(self.device), xe.to(self.device), y.to(self.device)
+            self.optimizer.zero_grad(set_to_none=True)
+            loss = self.criterion(self.model(xb, xe).reshape(-1), y)
+            loss.backward()
+            self.optimizer.step()
+            running += loss.item() * y.numel()
+            seen += y.numel()
+        return running / max(seen, 1)
 
     # ------------------------------------------------------------------
     def fit(self, train: SplitData | DataLoader, val: SplitData | DataLoader) -> TrainResult:
@@ -270,16 +292,7 @@ class Trainer:
         epoch = 0
         for epoch in range(1, cfg.max_epochs + 1):
             t0 = time.perf_counter()
-            self.model.train()
-            running, seen = 0.0, 0
-            for xb, xe, y in train_loader:
-                xb, xe, y = xb.to(self.device), xe.to(self.device), y.to(self.device)
-                self.optimizer.zero_grad(set_to_none=True)
-                loss = self.criterion(self.model(xb, xe).reshape(-1), y)
-                loss.backward()
-                self.optimizer.step()
-                running += loss.item() * y.numel()
-                seen += y.numel()
+            train_loss_running = self._train_epoch(train_loader)
 
             train_loss = evaluate_loss(self.model, train_eval_loader, self.device)
             val_loss = evaluate_loss(self.model, val_loader, self.device)
@@ -287,10 +300,10 @@ class Trainer:
                 raise FloatingPointError(f"val_loss não finita na época {epoch} ({self.run}).")
             improved = stopper.step(val_loss, epoch)
             if improved:
-                self._save_checkpoint(epoch, val_loss)
+                self._save_checkpoint(self.checkpoint_path, epoch, val_loss=val_loss)
             rows.append({"epoch": epoch, "train_loss": train_loss, "val_loss": val_loss,
                          "generalization_gap": val_loss - train_loss,
-                         "train_loss_running": running / max(seen, 1), "is_best": improved,
+                         "train_loss_running": train_loss_running, "is_best": improved,
                          "epoch_time_seconds": time.perf_counter() - t0})
             if cfg.verbose:
                 print(f"[{self.run}] época {epoch:3d}  train={train_loss:.4f}  val={val_loss:.4f}"
@@ -299,7 +312,7 @@ class Trainer:
                 break
         training_time = time.perf_counter() - start
 
-        history = self._write_history(rows)
+        history = self._write_history(rows, self.history_path, HISTORY_COLUMNS)
         checkpoint = torch.load(self.checkpoint_path, map_location=self.device, weights_only=False)
         self.model.load_state_dict(checkpoint["model_state_dict"])
         self.model.eval()
@@ -326,11 +339,66 @@ class Trainer:
             **self._data_metadata(train, val),
             **self.extra_metadata,
         }
-        self.metadata_path.parent.mkdir(parents=True, exist_ok=True)
-        self.metadata_path.write_text(json.dumps(metadata, indent=2, ensure_ascii=False, default=str),
-                                      encoding="utf-8")
+        self._write_metadata(metadata, self.metadata_path)
         return TrainResult(self.model, history, metadata, self.checkpoint_path, self.history_path,
                            self.metadata_path)
+
+    def fit_fixed_epochs(self, train: SplitData) -> TrainResult:
+        """Executa exatamente ``config.max_epochs`` épocas e salva o estado final."""
+        if not isinstance(train, SplitData):
+            raise TypeError("fit_fixed_epochs requer uma partição SplitData.")
+        _check_not_test(train, "treino")
+        cfg = self.config
+        run = f"{self.run}_fixed"
+        checkpoint_path = self.checkpoint_path.parent.with_name(run) / "final_model.pt"
+        history_path = self.history_path.with_name(f"{run}_history.csv")
+        metadata_path = self.metadata_path.with_name(f"{run}_metadata.json")
+        set_seed(self.seed, cfg.deterministic)
+        train_loader = make_dataloader(train, cfg.batch_size, shuffle=True, seed=self.seed,
+                                       num_workers=cfg.num_workers)
+        train_eval_loader = make_dataloader(train, batch_size=1024)
+
+        rows: list[dict[str, Any]] = []
+        start = time.perf_counter()
+        for epoch in range(1, cfg.max_epochs + 1):
+            t0 = time.perf_counter()
+            train_loss_running = self._train_epoch(train_loader)
+            train_loss = evaluate_loss(self.model, train_eval_loader, self.device)
+            if not math.isfinite(train_loss):
+                raise FloatingPointError(f"train_loss não finita na época {epoch} ({run}).")
+            rows.append({"epoch": epoch, "train_loss": train_loss, "train_loss_running": train_loss_running,
+                         "epoch_time_seconds": time.perf_counter() - t0})
+            if cfg.verbose:
+                print(f"[{run}] época {epoch:3d}  train={train_loss:.4f}")
+        training_time = time.perf_counter() - start
+
+        self._save_checkpoint(checkpoint_path, cfg.max_epochs, train_loss=train_loss)
+        history = self._write_history(rows, history_path, FIXED_HISTORY_COLUMNS)
+        metadata = {
+            "experiment_name": self.experiment,
+            "run": run,
+            "tag": self.tag,
+            "seed": self.seed,
+            "num_trainable_params": count_trainable_parameters(self.model),
+            "epochs_trained": cfg.max_epochs,
+            "stopped_early": False,
+            "final_train_loss": train_loss,
+            "training_time_seconds": training_time,
+            "hyperparameters": self._hyperparameters(),
+            "device": str(self.device),
+            "torch_version": torch.__version__,
+            "python_version": platform.python_version(),
+            "checkpoint_path": str(checkpoint_path),
+            "history_path": str(history_path),
+            "n_train": len(train),
+            "in_base": train.in_base,
+            "in_exp": train.in_exp,
+            "exp_columns": train.exp_columns,
+            "positive_rate_train": train.positive_rate,
+            **self.extra_metadata,
+        }
+        self._write_metadata(metadata, metadata_path)
+        return TrainResult(self.model, history, metadata, checkpoint_path, history_path, metadata_path)
 
     @staticmethod
     def _data_metadata(train: SplitData | DataLoader, val: SplitData | DataLoader) -> dict[str, Any]:
@@ -360,9 +428,23 @@ def train_model(experiment: str, train: SplitData, val: SplitData, seed: int,
     return trainer.fit(train, val)
 
 
+def train_model_fixed(experiment: str, train: SplitData, seed: int,
+                      train_config: Optional[TrainConfig] = None, model_kwargs: Optional[dict[str, Any]] = None,
+                      output_dir: Path | str = config.RESULTS, tag: Optional[str] = None,
+                      model: Optional[nn.Module] = None, extra_metadata: Optional[dict[str, Any]] = None) -> TrainResult:
+    """Fixa a seed antes de construir o modelo e treina por ``train_config.max_epochs`` épocas."""
+    _check_not_test(train, "treino")
+    train_config = train_config or TrainConfig()
+    set_seed(seed, train_config.deterministic)
+    if model is None:
+        model = build_model(experiment, in_base=train.in_base, in_exp=train.in_exp, **(model_kwargs or {}))
+    trainer = Trainer(model, experiment, seed, train_config, output_dir, tag, extra_metadata)
+    return trainer.fit_fixed_epochs(train)
+
+
 def load_checkpoint(path: Path | str, model: Optional[nn.Module] = None,
                     map_location: str | torch.device = "cpu") -> tuple[nn.Module, dict[str, Any]]:
-    """Carrega ``best_model.pt``. Sem ``model``, reconstrói pelo registro (``experiment`` + ``model_hparams``)."""
+    """Carrega o checkpoint. Sem ``model``, reconstrói pelo registro (``experiment`` + ``model_hparams``)."""
     checkpoint = torch.load(path, map_location=map_location, weights_only=False)
     if model is None:
         hparams = dict(checkpoint.get("model_hparams") or {})
@@ -370,7 +452,24 @@ def load_checkpoint(path: Path | str, model: Optional[nn.Module] = None,
             raise ValueError("Checkpoint sem model_hparams: passe o `model` já instanciado.")
         in_base, in_exp = hparams.pop("in_base"), hparams.pop("in_exp")
         model = build_model(checkpoint["experiment"], in_base=in_base, in_exp=in_exp, **hparams)
-    model.load_state_dict(checkpoint["model_state_dict"])
+    state = checkpoint["model_state_dict"]
+    from src.models.fusion import MLPIntermediateFusion, MLPLateAdditiveFusion
+
+    legacy_names = {}
+    if isinstance(model, MLPIntermediateFusion):
+        legacy_names = {"first": "first_hidden", "second": "second_hidden"}
+    elif isinstance(model, MLPLateAdditiveFusion):
+        legacy_names = {"base": "base_branch", "experimental": "price_branch"}
+    if legacy_names:
+        state = state.copy()
+        for key in list(state):
+            prefix, _, suffix = key.partition(".")
+            if prefix in legacy_names:
+                canonical = f"{legacy_names[prefix]}.{suffix}"
+                if canonical in state:
+                    raise ValueError(f"Checkpoint com chaves duplicadas para {canonical}.")
+                state[canonical] = state.pop(key)
+    model.load_state_dict(state)
     model.to(map_location).eval()
     return model, checkpoint
 

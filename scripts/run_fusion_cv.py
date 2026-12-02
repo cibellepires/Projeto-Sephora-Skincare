@@ -21,6 +21,8 @@ from sklearn.metrics import (  # noqa: E402
 )
 
 from src import config  # noqa: E402
+P4_SEEDS = (42, 123, 2024)
+
 from src.training import TrainConfig, load_p1_fold, predict_split, save_predictions, train_model  # noqa: E402
 
 
@@ -45,8 +47,8 @@ def run_fold(fold: int, output_dir: Path) -> list[dict]:
     tag = f"fold{fold:02d}"
     rows = []
     for experiment in MLP_EXPERIMENTS:
-        for seed in config.SEEDS:
-            result = train_model(experiment, train, val, seed, TrainConfig(device="cpu"),
+        for seed in P4_SEEDS:
+            result = train_model(experiment, train, val, seed, TrainConfig(device="cpu", weight_decay=0.01), model_kwargs={"dropout": 0.0},
                                  output_dir=output_dir, tag=tag)
             metadata = result.metadata
             predictions = predict_split(result.model, val, experiment, seed)
@@ -69,7 +71,7 @@ def run_fold(fold: int, output_dir: Path) -> list[dict]:
         baseline.fit(x_train, train.y)
         training_time = time.perf_counter() - start
         y_prob = baseline.predict_proba(x_val)[:, 1]
-        seed = config.SEEDS[0]
+        seed = P4_SEEDS[0]
         predictions = pd.DataFrame({
             "product_id": val.product_id, "y_true": val.y, "y_prob": y_prob,
             "experiment": name, "seed": seed, "split": val.name,

@@ -77,3 +77,27 @@ def test_fusion_training_and_checkpoint_roundtrip(splits, tmp_path, experiment, 
                                       "in_exp": splits["train"].in_exp}
     torch.testing.assert_close(predict_proba(restored_model, splits["val"]),
                                predict_proba(result.model, splits["val"]))
+
+
+@pytest.mark.parametrize(("experiment", "kwargs", "legacy_names"), [
+    ("E3", {}, {"first_hidden": "first", "second_hidden": "second"}),
+    ("E4", {"exp_hidden_size": 16}, {"base_branch": "base", "price_branch": "experimental"}),
+    ("E4m_cap", {"exp_hidden_size": 63}, {"base_branch": "base", "price_branch": "experimental"}),
+])
+def test_p5_checkpoints_with_legacy_layer_names(tmp_path, experiment, kwargs, legacy_names):
+    model = build_model(experiment, in_base=4, **kwargs).eval()
+    state = {}
+    for key, value in model.state_dict().items():
+        prefix, _, suffix = key.partition(".")
+        state[f"{legacy_names.get(prefix, prefix)}.{suffix}"] = value
+    path = tmp_path / "legacy.pt"
+    torch.save({"experiment": experiment, "model_hparams": model.hparams, "model_state_dict": state}, path)
+    restored, _ = load_checkpoint(path)
+    x_base, x_exp = torch.randn(3, 4), torch.randn(3, 1)
+    torch.testing.assert_close(restored(x_base, x_exp), model(x_base, x_exp))
+
+
+def test_price_variants_have_explicit_widths():
+    for experiment, width in (("E4-10", 10), ("E4-16", 16), ("E4m", 16)):
+        model = build_model(experiment, in_base=4)
+        assert model.price_branch[0][0].out_features == width
