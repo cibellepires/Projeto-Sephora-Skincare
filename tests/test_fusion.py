@@ -9,7 +9,7 @@ from src.training import TrainConfig, load_checkpoint, predict_proba, train_mode
 
 @pytest.mark.parametrize("experiment, model_class", [("E3", MLPIntermediateFusion), ("E4", MLPLateAdditiveFusion)])
 def test_fusion_registers_and_returns_one_logit_per_product(experiment, model_class):
-    model = build_model(experiment, in_base=4)
+    model = build_model(experiment, in_base=4).eval()
     assert experiment in available_experiments()
     assert isinstance(model, model_class)
     assert not any(isinstance(layer, nn.Sigmoid) for layer in model.modules())
@@ -25,7 +25,7 @@ def test_fusion_registers_and_returns_one_logit_per_product(experiment, model_cl
 
 
 def test_e3_concatenates_price_after_first_hidden_layer():
-    model = build_model("E3", in_base=4)
+    model = build_model("E3", in_base=4).eval()
     x_base = torch.randn(3, 4)
     price = torch.tensor([[1.0], [2.0], [3.0]])
     assert model.first_hidden[0].in_features == 4
@@ -38,7 +38,7 @@ def test_e3_concatenates_price_after_first_hidden_layer():
 
 
 def test_e4_price_effect_on_the_logit_is_independent_of_base_features():
-    model = build_model("E4", in_base=4)
+    model = build_model("E4", in_base=4).eval()
     for parameter in model.price_branch.parameters():
         nn.init.ones_(parameter)
 

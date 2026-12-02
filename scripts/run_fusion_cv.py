@@ -21,9 +21,9 @@ from sklearn.metrics import (  # noqa: E402
 )
 
 from src import config  # noqa: E402
-P4_SEEDS = (42, 123, 2024)
-
 from src.training import TrainConfig, load_p1_fold, predict_split, save_predictions, train_model  # noqa: E402
+
+P4_SEEDS = (42, 123, 2024)
 
 
 MLP_EXPERIMENTS = ("E1", "E2", "E3", "E4")
