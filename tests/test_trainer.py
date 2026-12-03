@@ -12,6 +12,7 @@ from torch import nn
 
 from src import config
 from src.models.mlp import BaseFusionMLP, MLPEarlyFusion
+from src.training import train_model_fixed
 from src.training.data import SplitData, split_from_frame, splits_from_frames
 from src.training.synthetic import make_synthetic_frames
 from src.training.trainer import (HISTORY_COLUMNS, EarlyStopping, TrainConfig, Trainer, load_checkpoint,
@@ -76,6 +77,45 @@ def test_max_epochs_respected(splits, tmp_path):
     cfg = TrainConfig(max_epochs=3, patience=100)
     res = train_model("E2", splits["train"], splits["val"], seed=1, train_config=cfg, output_dir=tmp_path)
     assert res.metadata["epochs_trained"] == 3 and res.metadata["stopped_early"] is False
+
+
+def test_fixed_epochs_run_all_epochs_and_save_final_artifacts(splits, tmp_path):
+    train = splits["train"]
+    cfg = TrainConfig(lr=0.0, max_epochs=4, patience=1, batch_size=32, device="cpu")
+    res = train_model_fixed("E2", train, seed=42, train_config=cfg, output_dir=tmp_path)
+
+    assert res.history["epoch"].tolist() == [1, 2, 3, 4]
+    assert res.history["train_loss"].nunique() == 1
+    assert "val_loss" not in res.history
+    assert res.checkpoint_path == tmp_path / "checkpoints" / "E2_seed42_fixed" / "final_model.pt"
+    loaded, checkpoint = load_checkpoint(res.checkpoint_path)
+    assert checkpoint["epoch"] == cfg.max_epochs
+    expected_steps = cfg.max_epochs * ((len(train) + cfg.batch_size - 1) // cfg.batch_size)
+    optimizer_states = checkpoint["optimizer_state_dict"]["state"].values()
+    assert {state["step"].item() for state in optimizer_states} == {expected_steps}
+    np.testing.assert_array_equal(predict_proba(res.model, train), predict_proba(loaded, train))
+
+    pd.testing.assert_frame_equal(pd.read_csv(res.history_path), res.history)
+    assert res.history_path.with_suffix(".json").is_file()
+    metadata = json.loads(res.metadata_path.read_text(encoding="utf-8"))
+    assert metadata["epochs_trained"] == cfg.max_epochs
+    assert metadata["stopped_early"] is False
+    assert metadata["final_train_loss"] == pytest.approx(res.history["train_loss"].iloc[-1])
+    assert "n_val" not in metadata
+
+
+def test_fixed_epochs_reproducible_by_seed(splits, tmp_path):
+    cfg = TrainConfig(max_epochs=3, device="cpu")
+    kwargs = {"train_config": cfg, "model_kwargs": {"dropout": 0.2}, "output_dir": tmp_path}
+    a = train_model_fixed("E2", splits["train"], seed=42, tag="a", **kwargs)
+    b = train_model_fixed("E2", splits["train"], seed=42, tag="b", **kwargs)
+    c = train_model_fixed("E2", splits["train"], seed=7, tag="c", **kwargs)
+
+    pd.testing.assert_frame_equal(a.history.drop(columns="epoch_time_seconds"),
+                                  b.history.drop(columns="epoch_time_seconds"))
+    for name, weights in a.model.state_dict().items():
+        assert torch.equal(weights, b.model.state_dict()[name]), name
+    assert not np.allclose(a.history["train_loss"], c.history["train_loss"])
 
 
 # --------------------------------------------------------------- reprodutibilidade
@@ -157,6 +197,12 @@ def test_test_split_is_refused_in_training(splits, tmp_path):
     for train, val in ((splits["test"], splits["val"]), (splits["train"], splits["test"])):
         with pytest.raises(ValueError, match="test"):
             train_model("E1", train, val, 0, FAST, output_dir=tmp_path)
+
+
+def test_fixed_epochs_refuses_test_split(splits, tmp_path):
+    with pytest.raises(ValueError, match="test"):
+        train_model_fixed("E1", splits["test"], 0, FAST, output_dir=tmp_path)
+    assert not list(tmp_path.iterdir())
 
 
 # --------------------------------------------------------------- reuso por P4
