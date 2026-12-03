@@ -22,6 +22,8 @@ MLPS = ["E1", "E2", "E3", "E4-10"]
 BASE = {"E0_DUMMY": "Dummy", "E0_LOGREG_SEM_PRECO": "Logística s/ preço",
         "E0_LOGREG_COM_PRECO": "Logística c/ preço"}
 CONTRASTS = [("E4-10", "E2"), ("E3", "E2"), ("E2", "E1")]
+# Análise complementar (exploratória, sem correção para comparações múltiplas): todos os pares
+ALL_PAIRS = [("E2", "E1"), ("E3", "E1"), ("E4-10", "E1"), ("E3", "E2"), ("E4-10", "E2"), ("E4-10", "E3")]
 LABELS = {"E4-10 - E2": "E4-10 − E2 (primário)", "E3 - E2": "E3 − E2", "E2 - E1": "E2 − E1 (preço)"}
 
 
@@ -98,6 +100,17 @@ def main():
     plot_deltas(ctd, out_f / "p6_dev_delta_auc.png",
                 title="ΔROC-AUC OOF (desenvolvimento) com IC 95%")
 
+    # ---------- Complementar: todos os pares (teste e desenvolvimento) ----------
+    fam_dev = dev.loc[wd.index, "family_id"].values
+    pt = contrasts_table(w, ALL_PAIRS, families=fam.values, n_resamples=args.resamples, seed=2026)
+    pdv = contrasts_table(wd, ALL_PAIRS, families=fam_dev, n_resamples=args.resamples, seed=2026)
+    cols = ["contraste", "delta", "ci_low", "ci_high", "p_delta_pos", "interpretacao"]
+    allp = pt[cols].merge(pdv[cols], on="contraste", suffixes=("_teste", "_dev"))
+    allp.to_csv(out_a / "p6_todos_pares_bootstrap.csv", index=False)
+    pt["rotulo"] = pt["contraste"].str.replace(" - ", " − ")
+    plot_deltas(pt, out_f / "p6_teste_todos_pares_delta_auc.png",
+                title="ΔROC-AUC de todos os pares no teste (IC 95%, exploratório)")
+
     # ---------- Complexidade e gap ----------
     rows = []
     for e in MLPS:
@@ -112,7 +125,7 @@ def main():
     pd.DataFrame(rows).to_csv(out_a / "p6_complexidade_gap.csv", index=False)
 
     pd.set_option("display.width", 200)
-    for f in ["p6_teste_metricas", "p6_teste_bootstrap", "p6_dev_bootstrap", "p6_teste_confusao", "p6_complexidade_gap"]:
+    for f in ["p6_teste_metricas", "p6_teste_bootstrap", "p6_dev_bootstrap", "p6_todos_pares_bootstrap", "p6_teste_confusao", "p6_complexidade_gap"]:
         print(f"\n== {f}\n", pd.read_csv(out_a / f"{f}.csv").round(4).to_string(index=False))
 
 
